@@ -63,3 +63,6 @@ Create a Docker web service from this repository. Set `JWT_SECRET`, `COOKIE_SECU
 ```
 
 Browser checks require a running server at http://127.0.0.1:8000 and Chromium installed using `.venv/bin/playwright install chromium`. See `VALIDATION.md` for actual results and environment limitations.
+
+
+https://ai-app-atlas.onrender.com
