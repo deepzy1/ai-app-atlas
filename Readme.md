@@ -1,6 +1,6 @@
 # AI App Atlas
 
-Discover AI projects. Understand them. Find your next SaaS idea.
+Discover AI projects. Build your business idea.
 
 A responsive directory of the projects in [Awesome LLM Apps](https://github.com/shubhamsaboo/awesome-llm-apps), built with FastAPI, SQLite, SQLAlchemy, HTML, CSS, and vanilla JavaScript. The UI follows the supplied AI App Atlas mockup and [Byte-Sized Algorithms](https://byte-sized-algorithms.vercel.app/).
 
@@ -22,6 +22,18 @@ python3 -m venv .venv
 export JWT_SECRET="$(python3 -c 'import secrets; print(secrets.token_urlsafe(48))')"
 .venv/bin/uvicorn backend.main:app --host 0.0.0.0 --port 8000
 ```
+
+## SaaS opportunities and developer enquiries
+
+Open `/saas-builder` to describe a business idea, explore catalog-grounded foundations, inspect reuse/customization requirements and generate an MVP roadmap. Guests can submit a prefilled development enquiry without creating an account. The private `/admin/leads` dashboard tracks qualification, quotations, conversion and open pipeline, with search/filtering, editing and CSV export.
+
+Grant your existing account access from the server, then sign in again:
+
+```bash
+docker compose exec -T atlas python -m backend.admin --email you@example.com
+```
+
+Public registration never grants administrator permissions. SMTP notifications are optional and disabled by default; configure the variables in `.env.example`. The privacy page supports enquiry deletion with the private code shown after submission. See [Phase 2.1 delivery and setup](PHASE2_1.md) for security, API behavior, files changed, verification and limitations.
 
 ## Catalog provenance
 
@@ -46,7 +58,7 @@ Restart the application after refreshing. Removed entries are archived from disc
 
 ## Pages and API
 
-Pages: `/`, `/explore`, `/apps/{slug}`, `/learning-paths`, `/compare`, `/saved`, `/login`, `/register`, `/dashboard`. Detail pages share one template backed by SQLite. Browser back/forward navigation is supported.
+Pages: `/`, `/explore`, `/apps/{slug}`, `/learning-paths`, `/compare`, `/saved`, `/login`, `/register`, `/dashboard`, `/saas-builder`, `/privacy`, and protected `/admin/leads`. Detail pages share one template backed by SQLite. Browser back/forward navigation is supported.
 
 API docs: `/docs`. Public endpoints: `/api/apps`, `/api/apps/{slug}`, `/api/categories`, `/api/search`. Account endpoints: `/api/auth/register`, `/api/auth/login`, `/api/auth/logout`, `/api/auth/me`, `/api/saved`, `/api/saved/{app_id}`, `/api/progress`, `/api/progress/{app_id}`, `/api/preferences`. Authentication uses an expiring JWT in an HttpOnly, SameSite cookie; passwords use Argon2. Logout revokes existing tokens by increasing the user's token version. Set `COOKIE_SECURE=true` behind production HTTPS.
 

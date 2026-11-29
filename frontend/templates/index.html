@@ -3,11 +3,12 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Discover practical open-source AI projects, explore their source guides, and find your next idea to build.">
+  <meta name="description" content="AI App Atlas: Discover AI projects. Build your business idea. Explore open-source foundations, plan your MVP, or discuss custom development.">
   <meta name="theme-color" content="#2563eb">
-  <title>AI App Atlas · Find your next AI project</title>
+  <title>AI App Atlas · Discover AI projects. Build your business idea.</title>
   <link rel="icon" type="image/svg+xml" href="/static/images/favicon.svg">
   <link rel="stylesheet" href="/static/css/styles.css">
+  <link rel="stylesheet" href="/static/css/opportunities.css">
   <script src="/static/js/theme.js"></script>
   <script defer src="/static/js/lucide.min.js"></script>
   <script defer src="/static/js/app.js"></script>
@@ -21,6 +22,7 @@
       <a href="/" data-nav data-route="discover"><i data-lucide="compass"></i>Discover</a>
       <a href="/learning-paths" data-nav data-route="learning-paths"><i data-lucide="graduation-cap"></i>Learning Paths</a>
       <a href="/compare" data-nav data-route="compare"><i data-lucide="scale"></i>Compare<span class="count-badge" id="compare-count" hidden></span></a>
+      <a href="/saas-builder" data-nav data-route="saas-builder"><i data-lucide="rocket"></i>SaaS Builder</a>
       <a href="/saved" data-nav data-route="saved"><i data-lucide="bookmark"></i>Saved</a>
     </nav>
     <label class="header-search"><i data-lucide="search"></i><input id="header-search" type="search" placeholder="Search apps, agents, tools…" aria-label="Search the app library" autocomplete="off"><kbd>Ctrl K</kbd></label>
@@ -33,6 +35,7 @@
       <div class="sidebar-heading"><h2>Explore library</h2><span id="library-count">Loading projects…</span></div>
       <nav id="category-nav" aria-label="Project categories"><div class="skeleton nav-skeleton"></div></nav>
       <div class="workspace-nav"><span class="eyebrow">YOUR WORKSPACE</span><a href="/saved" data-nav><i data-lucide="bookmark"></i>Saved apps<span id="saved-count"></span></a><button id="recent-button"><i data-lucide="history"></i>Recently viewed</button><a href="/dashboard" data-nav><i data-lucide="layout-dashboard"></i>My dashboard</a></div>
+      <nav class="workspace-nav opportunity-links" aria-label="Business ideas"><a href="/saas-builder" data-nav><i data-lucide="lightbulb"></i>My opportunities</a><button data-contact="general"><i data-lucide="message-square"></i>Contact Developer</button><a href="/admin/leads" data-nav id="admin-nav" hidden><i data-lucide="inbox"></i>Developer enquiries</a><a href="/privacy" data-nav><i data-lucide="shield-check"></i>Privacy & enquiry data</a></nav>
       <div class="sidebar-footer"><div class="open-source-icon"><i data-lucide="github"></i></div><strong>Open source. Open possibilities.</strong><p>Small projects.<br>Big starting points.</p><a href="https://github.com/shubhamsaboo/awesome-llm-apps" target="_blank" rel="noopener noreferrer">Explore the source <i data-lucide="external-link"></i></a></div>
       <span class="sidebar-credit">Made for curious builders.</span>
     </aside>
@@ -40,12 +43,15 @@
     <aside class="right-rail" aria-label="Your launchpad">
       <div class="rail-heading"><i data-lucide="rocket"></i><h2>Your launchpad</h2></div>
       <section class="launch-card" id="launch-card"><span class="label-pill">A GREAT PLACE TO START</span><h3>Find your first project</h3><p>Practical ideas, ready to explore.</p></section>
-      <section class="rail-card saas-card"><div class="rail-section-title"><span class="mini-icon"><i data-lucide="lightbulb"></i></span><h3>From idea to your first SaaS</h3></div><p class="rail-subtitle">Start small. Build something useful.</p><ol class="steps"><li><span>1</span><div><strong>Pick a real problem</strong><small>Find a workflow worth improving.</small></div></li><li><span>2</span><div><strong>Explore a starter app</strong><small>Make it work, then make it yours.</small></div></li><li><span>3</span><div><strong>Talk to 5 potential users</strong><small>Learn before you build more.</small></div></li></ol><a href="/learning-paths" data-nav class="text-link">Find your learning path <i data-lucide="graduation-cap"></i></a></section>
+      <section class="rail-card saas-card"><div class="rail-section-title"><span class="mini-icon"><i data-lucide="lightbulb"></i></span><h3>Your idea, a starting point</h3></div><p class="rail-subtitle">Describe a workflow. Explore real projects and what it takes to make them yours.</p><a href="/saas-builder" data-nav class="secondary-button">Open SaaS Builder</a><div class="rail-service"><strong>Need a custom solution?</strong><p>Explore at your own pace. When you're ready, discuss your project with the developer.</p><button class="primary-button" data-contact="general"><i data-lucide="message-square"></i>Contact Developer</button></div></section>
       <section class="rail-card theme-studio"><div class="rail-section-title"><i data-lucide="palette"></i><h3>Theme studio</h3><span class="subtle-label">12 colors</span></div><p class="rail-subtitle">A little more you.</p><div id="rail-themes" class="theme-grid"></div></section>
       <div class="rail-note"><i data-lucide="heart"></i><span>Built with open source.<br>Made for your next possibility.</span></div>
     </aside>
   </div>
   <div class="toast" id="toast" role="status" hidden></div>
   <dialog id="recent-dialog"><div class="dialog-heading"><h2>Recently viewed</h2><button id="close-recent" class="icon-button" aria-label="Close recently viewed"><i data-lucide="x"></i></button></div><div id="recent-list"></div></dialog>
+  <dialog id="enquiry-dialog" aria-labelledby="enquiry-title"></dialog>
+  <dialog id="lead-dialog" aria-labelledby="lead-title"></dialog>
+  <script defer src="/static/js/opportunities.js"></script>
 </body>
 </html>

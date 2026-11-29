@@ -10,3 +10,14 @@ The implementation was built and checked locally. No external deployment was per
 - Knowledge graph: `graphify update .` regenerated the project graph without LLM calls.
 
 The tests verify the directory application, not the runtime behavior of the upstream AI projects. Setup blocks are source excerpts; source applications were not executed. Difficulty, learning sequences, and SaaS prompts are editorial suggestions. Render configuration is supplied; deployment to Render has not been tested. The upstream Starlette test client emits a deprecation warning about its httpx adapter; tests pass.
+
+
+## Phase 2.1 — SaaS opportunities and developer enquiries
+
+- The API suite now has 25 passing tests, covering guest submissions, strict consent/field validation, honeypot/rate limits, oversized bodies, cross-origin rejection, persistence, privacy deletion, guest/regular-user administrator rejection, all lead statuses, private notes, quotations, filtering, formula-safe CSV exports, catalog-grounded ranking, roadmap context and SMTP failure isolation. Existing catalog and account tests remain.
+- The new isolated browser check in `scripts/check_phase21_browser.py` passes the full public-to-private enquiry journey and existing discovery regressions. It checks all 12 themes and layouts at 1536, 1024, 768, 390 and 320 pixels with no JavaScript page errors or page-wide overflow. Screenshots and results: `tmp/phase21/`.
+- Docker is rebuilt with the existing Compose project and SQLite volume. Original user/saved/preference/progress/catalog counts are preserved. `scripts/check_phase21_docker.py` checks enquiry/opportunity persistence across a real restart and cleans up its own records.
+- The owner-selected existing account has administrator access through the server-only grant command. No public administrator setup endpoint exists.
+- Real SMTP delivery remains unconfigured/unverified. Notifications are optional, and failure cannot roll back the saved enquiry. In-memory rate limits target the existing single-worker setup. Matching is lexical and source-grounded; upstream applications are not tested or certified by this work. Hosted Render deployment was not performed.
+
+See `PHASE2_1.md` for the full file manifest, setup and known limitations.

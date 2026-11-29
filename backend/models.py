@@ -1,5 +1,7 @@
-from sqlalchemy import JSON, ForeignKey, Integer, String, UniqueConstraint
-from sqlalchemy.orm import Mapped, mapped_column
+from datetime import datetime, timezone
+from decimal import Decimal
+from sqlalchemy import JSON, Boolean, DateTime, ForeignKey, Integer, Numeric, String, Text, UniqueConstraint
+from sqlalchemy.orm import Mapped, mapped_column, relationship
 from .database import Base
 
 class User(Base):
@@ -45,3 +47,48 @@ class UserPreference(Base):
     __tablename__ = 'user_preferences'
     user_id: Mapped[int] = mapped_column(ForeignKey('users.id', ondelete='CASCADE'), primary_key=True)
     theme: Mapped[str] = mapped_column(String(20), default='blue')
+
+def utcnow():
+    return datetime.now(timezone.utc)
+
+class Administrator(Base):
+    """Granted only by the server CLI; registration never writes this table."""
+    __tablename__ = 'administrators'
+    user_id: Mapped[int] = mapped_column(ForeignKey('users.id', ondelete='CASCADE'), primary_key=True)
+
+class Opportunity(Base):
+    __tablename__ = 'opportunities'
+    id: Mapped[int] = mapped_column(primary_key=True)
+    token: Mapped[str] = mapped_column(String(64), unique=True, index=True)
+    business_idea: Mapped[str] = mapped_column(Text)
+    preferences: Mapped[dict] = mapped_column(JSON)
+    recommendations: Mapped[list] = mapped_column(JSON)
+    created_at: Mapped[datetime] = mapped_column(DateTime(timezone=True), default=utcnow, index=True)
+
+class DeveloperLead(Base):
+    __tablename__ = 'developer_leads'
+    id: Mapped[int] = mapped_column(primary_key=True)
+    name: Mapped[str] = mapped_column(String(80))
+    email: Mapped[str] = mapped_column(String(254), index=True)
+    phone: Mapped[str] = mapped_column(String(40), default='')
+    company: Mapped[str] = mapped_column(String(180), default='')
+    opportunity_id: Mapped[int | None] = mapped_column(ForeignKey('opportunities.id', ondelete='SET NULL'), index=True)
+    application_id: Mapped[int | None] = mapped_column(ForeignKey('applications.id', ondelete='SET NULL'), index=True)
+    project_name: Mapped[str] = mapped_column(String(180), default='')
+    project_url: Mapped[str] = mapped_column(String(1000), default='')
+    business_idea: Mapped[str] = mapped_column(Text)
+    required_customizations: Mapped[str] = mapped_column(Text, default='')
+    required_features: Mapped[str] = mapped_column(Text, default='')
+    budget_range: Mapped[str] = mapped_column(String(100), default='Not sure yet')
+    expected_timeline: Mapped[str] = mapped_column(String(100), default='Exploring')
+    additional_notes: Mapped[str] = mapped_column(Text, default='')
+    consent: Mapped[bool] = mapped_column(Boolean)
+    status: Mapped[str] = mapped_column(String(30), default='new', index=True)
+    quoted_amount: Mapped[Decimal | None] = mapped_column(Numeric(14, 2))
+    quote_currency: Mapped[str] = mapped_column(String(3), default='INR')
+    private_notes: Mapped[str] = mapped_column(Text, default='')
+    deletion_token_hash: Mapped[str] = mapped_column(String(64), unique=True)
+    created_at: Mapped[datetime] = mapped_column(DateTime(timezone=True), default=utcnow, index=True)
+    updated_at: Mapped[datetime] = mapped_column(DateTime(timezone=True), default=utcnow, onupdate=utcnow)
+    application: Mapped[Application | None] = relationship()
+    opportunity: Mapped[Opportunity | None] = relationship()

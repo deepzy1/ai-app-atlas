@@ -14,7 +14,8 @@ from sqlalchemy.orm import Session
 from .auth import DUMMY_HASH, current_user, passwords, set_cookie
 from .catalog import seed_catalog, serialize
 from .database import Base, ROOT, engine, get_db
-from .models import Application, Category, SavedApp, User, UserPreference, UserProgress
+from .models import Administrator, Application, Category, SavedApp, User, UserPreference, UserProgress
+from .leads import router as leads_router, require_admin
 from .schemas import Login, Preferences, Progress, Register
 
 @asynccontextmanager
@@ -24,24 +25,34 @@ async def lifespan(_):
     yield
 
 app = FastAPI(title='AI App Atlas', lifespan=lifespan)
+app.include_router(leads_router)
 app.mount('/static', StaticFiles(directory=ROOT / 'frontend/static'), name='static')
 attempts = defaultdict(deque)
 
 @app.middleware('http')
 async def response_headers(request: Request, call_next):
     origin = request.headers.get('origin')
+    if request.method in {'POST','DELETE','PUT','PATCH'} and request.headers.get('sec-fetch-site') == 'cross-site':
+        return JSONResponse({'detail': 'Cross-site requests are not allowed'}, status_code=403)
     if request.method in {'POST','DELETE','PUT','PATCH'} and origin:
         # TLS terminates at a reverse proxy on hosts such as Render. Compare
         # public authorities rather than the internal HTTP scheme.
         parsed = urlsplit(origin)
         if parsed.scheme not in {'http', 'https'} or parsed.netloc != request.headers.get('host'):
             return JSONResponse({'detail': 'Cross-origin requests are not allowed'}, status_code=403)
+    if request.method in {'POST', 'PATCH', 'PUT'} and request.url.path.startswith('/api/'):
+        body = bytearray()
+        async for chunk in request.stream():
+            body.extend(chunk)
+            if len(body) > 65536:
+                return JSONResponse({'detail': 'Request body is too large'}, status_code=413)
+        request._body = bytes(body)
     response = await call_next(request)
     response.headers['X-Content-Type-Options'] = 'nosniff'
     response.headers['Referrer-Policy'] = 'strict-origin-when-cross-origin'
     response.headers['X-Frame-Options'] = 'DENY'
     response.headers['Content-Security-Policy'] = "default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; font-src 'self'; connect-src 'self'; frame-ancestors 'none'; base-uri 'self'; form-action 'self'"
-    if request.url.path.startswith('/api/'):
+    if request.url.path.startswith(('/api/', '/admin/')):
         response.headers['Cache-Control'] = 'no-store'
     return response
 
@@ -59,7 +70,8 @@ def rate_limit(request):
 
 def profile(user, db):
     pref = db.get(UserPreference, user.id)
-    return {'id': user.id, 'name': user.name, 'email': user.email, 'theme': pref.theme if pref else 'blue'}
+    return {'id': user.id, 'name': user.name, 'email': user.email, 'theme': pref.theme if pref else 'blue',
+            'is_admin': db.get(Administrator, user.id) is not None}
 
 @app.get('/api/health')
 def health(db: Session = Depends(get_db)):
@@ -186,6 +198,8 @@ def preferences(data: Preferences, user: User = Depends(current_user), db: Sessi
 @app.get('/login')
 @app.get('/register')
 @app.get('/dashboard')
+@app.get('/saas-builder')
+@app.get('/privacy')
 def shell():
     return FileResponse(ROOT / 'frontend/templates/index.html')
 
@@ -193,4 +207,8 @@ def shell():
 def app_shell(slug: str, db: Session = Depends(get_db)):
     if not db.scalar(select(Application.id).where(Application.slug == slug)):
         raise HTTPException(404, 'Application not found')
+    return shell()
+
+@app.get('/admin/leads', dependencies=[Depends(require_admin)])
+def admin_leads_shell():
     return shell()

@@ -1,21 +1,9 @@
-import os
-import tempfile
-
-_directory = tempfile.TemporaryDirectory(prefix='atlas-tests-')
-os.environ['DATABASE_URL'] = 'sqlite:///' + _directory.name + '/test.db'
-os.environ['JWT_SECRET'] = 'isolated-tests-only-secret-' + 'x' * 40
-
 import pytest
 from fastapi.testclient import TestClient
 from sqlalchemy import select
 from backend.database import Session, engine
 from backend.main import app
 from backend.models import User
-
-@pytest.fixture(scope='module')
-def client():
-    with TestClient(app) as client:
-        yield client
 
 def test_complete_catalog_and_all_detail_pages(client):
     result = client.get('/api/apps?limit=1000').json()
