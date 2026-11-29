@@ -1,0 +1,1508 @@
+{
+  "backend/__init__.py": {
+    "mtime": 1795961246.3333235,
+    "seen": 1795962089.7024355,
+    "ast_hash": "d41d8cd98f00b204e9800998ecf8427e",
+    "semantic_hash": ""
+  },
+  "backend/auth.py": {
+    "mtime": 1795961246.865318,
+    "seen": 1795962089.7024415,
+    "ast_hash": "40535050d44dab73e5b0c741a753b179",
+    "semantic_hash": ""
+  },
+  "backend/catalog.py": {
+    "mtime": 1795962135.7544706,
+    "seen": 1795962378.0412436,
+    "ast_hash": "885e75ad461c63251e455c2fd9d3c29c",
+    "semantic_hash": ""
+  },
+  "backend/database.py": {
+    "mtime": 1795961246.469322,
+    "seen": 1795962089.7024477,
+    "ast_hash": "d927ac6e27f0f3c710d150c426ece8cd",
+    "semantic_hash": ""
+  },
+  "backend/main.py": {
+    "mtime": 1795962305.1851213,
+    "seen": 1795962378.041326,
+    "ast_hash": "76629d707e8b2445c698af8c63666d12",
+    "semantic_hash": ""
+  },
+  "backend/models.py": {
+    "mtime": 1795961246.6023207,
+    "seen": 1795962089.7024527,
+    "ast_hash": "fd86f9861f4e3d475d28bbdca2984411",
+    "semantic_hash": ""
+  },
+  "backend/schemas.py": {
+    "mtime": 1795961246.7333195,
+    "seen": 1795962089.7024553,
+    "ast_hash": "2165ef37d212705e1cce4ba0fe185549",
+    "semantic_hash": ""
+  },
+  "data/catalog/import-report.json": {
+    "mtime": 1795962083.7588823,
+    "seen": 1795962089.7024577,
+    "ast_hash": "0e06acf73c3847ecfd1ac15645c6c915",
+    "semantic_hash": ""
+  },
+  "data/catalog/source-tree.json": {
+    "mtime": 1795962074.5285401,
+    "seen": 1795962089.70246,
+    "ast_hash": "79c34e03070e0fc4378cef1eb46ff14c",
+    "semantic_hash": ""
+  },
+  "frontend/static/js/app.js": {
+    "mtime": 1795962154.3706536,
+    "seen": 1795962378.0415955,
+    "ast_hash": "3337c48d9c671dfd62631171e2a08db5",
+    "semantic_hash": ""
+  },
+  "frontend/static/js/lucide.min.js": {
+    "mtime": 1795961713.6501977,
+    "seen": 1795962089.7024648,
+    "ast_hash": "be92f985b6e9aa4c37648c5eea72a759",
+    "semantic_hash": ""
+  },
+  "frontend/static/js/theme.js": {
+    "mtime": 1795961507.5312064,
+    "seen": 1795962089.7024677,
+    "ast_hash": "c165c03a093954aae9d454961daddc5f",
+    "semantic_hash": ""
+  },
+  "scripts/check_browser.py": {
+    "mtime": 1795962023.4742334,
+    "seen": 1795962089.7024698,
+    "ast_hash": "40b424b8003af627282b6f4d2723bfcf",
+    "semantic_hash": ""
+  },
+  "scripts/create_guide.py": {
+    "mtime": 1795962233.947625,
+    "seen": 1795962378.0417795,
+    "ast_hash": "30906a3f554c1615f8ef20ecee204f56",
+    "semantic_hash": ""
+  },
+  "scripts/import_catalog.py": {
+    "mtime": 1795962069.692974,
+    "seen": 1795962089.7024748,
+    "ast_hash": "3ae1b8f630960dd0a295859c09d84449",
+    "semantic_hash": ""
+  },
+  "tests/test_api.py": {
+    "mtime": 1795962305.3301213,
+    "seen": 1795962378.041838,
+    "ast_hash": "c4dd7e775c4cb5d100ba19e6918ca6a6",
+    "semantic_hash": ""
+  },
+  "Readme.md": {
+    "mtime": 1795962366.8662562,
+    "seen": 1795962378.0418413,
+    "ast_hash": "978cef3a5317f3199edd86135f9c377f",
+    "semantic_hash": ""
+  },
+  "data/catalog/readmes/README.md": {
+    "mtime": 1795962074.9268937,
+    "seen": 1795962089.702482,
+    "ast_hash": "7345911f6c6908021c79ff3b7bf61053",
+    "semantic_hash": ""
+  },
+  "data/catalog/readmes/advanced_ai_agents/autonomous_game_playing_agent_apps/ai_3dpygame_r1/README.md": {
+    "mtime": 1795962074.9282005,
+    "seen": 1795962089.7024848,
+    "ast_hash": "f625e9d45e22c0d87957a475d7dc6418",
+    "semantic_hash": ""
+  },
+  "data/catalog/readmes/advanced_ai_agents/autonomous_game_playing_agent_apps/ai_chess_agent/README.md": {
+    "mtime": 1795962074.9287667,
+    "seen": 1795962089.7024872,
+    "ast_hash": "769456f367e6786d9a22e586cb54b8d2",
+    "semantic_hash": ""
+  },
+  "data/catalog/readmes/advanced_ai_agents/autonomous_game_playing_agent_apps/ai_tic_tac_toe_agent/README.md": {
+    "mtime": 1795962074.9292388,
+    "seen": 1795962089.7024896,
+    "ast_hash": "270fe11ac0acb9b215af3ee36f407354",
+    "semantic_hash": ""
+  },
+  "data/catalog/readmes/advanced_ai_agents/multi_agent_apps/agent_teams/ag2_adaptive_research_team/README.md": {
+    "mtime": 1795962074.929663,
+    "seen": 1795962089.7024922,
+    "ast_hash": "e4b872846c9fc3d6b6f016bb70d73141",
+    "semantic_hash": ""
+  },
+  "data/catalog/readmes/advanced_ai_agents/multi_agent_apps/agent_teams/ai_competitor_intelligence_agent_team/README.md": {
+    "mtime": 1795962074.9300072,
+    "seen": 1795962089.7024949,
+    "ast_hash": "f38e8804b5240ce7c25f7b3953ec4595",
+    "semantic_hash": ""
+  },
+  "data/catalog/readmes/advanced_ai_agents/multi_agent_apps/agent_teams/ai_finance_agent_team/README.md": {
+    "mtime": 1795962074.9303849,
+    "seen": 1795962089.7024972,
+    "ast_hash": "262376c4f663ae1c39c33b35aa45441f",
+    "semantic_hash": ""
+  },
+  "data/catalog/readmes/advanced_ai_agents/multi_agent_apps/agent_teams/ai_game_design_agent_team/README.md": {
+    "mtime": 1795962074.9307687,
+    "seen": 1795962089.7024996,
+    "ast_hash": "7fbe8e13966822b401e079cfb39f154f",
+    "semantic_hash": ""
+  },
+  "data/catalog/readmes/advanced_ai_agents/multi_agent_apps/agent_teams/ai_legal_agent_team/README.md": {
+    "mtime": 1795962074.9311101,
+    "seen": 1795962089.7025025,
+    "ast_hash": "f471a5eb798c71fcc588afb7cb600ca1",
+    "semantic_hash": ""
+  },
+  "data/catalog/readmes/advanced_ai_agents/multi_agent_apps/agent_teams/ai_legal_agent_team/local_ai_legal_agent_team/README.md": {
+    "mtime": 1795962074.9311101,
+    "seen": 1795962089.7025046,
+    "ast_hash": "d41d8cd98f00b204e9800998ecf8427e",
+    "semantic_hash": ""
+  },
+  "data/catalog/readmes/advanced_ai_agents/multi_agent_apps/agent_teams/ai_real_estate_agent_team/README.md": {
+    "mtime": 1795962074.9315047,
+    "seen": 1795962089.7025073,
+    "ast_hash": "214afdfbc42289e6e01ffe692c0d08c9",
+    "semantic_hash": ""
+  },
+  "data/catalog/readmes/advanced_ai_agents/multi_agent_apps/agent_teams/ai_recruitment_agent_team/README.md": {
+    "mtime": 1795962075.277874,
+    "seen": 1795962089.70251,
+    "ast_hash": "c6a7d72e309902e2f3b11e1f72cd540f",
+    "semantic_hash": ""
+  },
+  "data/catalog/readmes/advanced_ai_agents/multi_agent_apps/agent_teams/ai_sales_intelligence_agent_team/README.md": {
+    "mtime": 1795962075.2784746,
+    "seen": 1795962089.7025125,
+    "ast_hash": "b157cec0b993adf7243e81d85c1abd31",
+    "semantic_hash": ""
+  },
+  "data/catalog/readmes/advanced_ai_agents/multi_agent_apps/agent_teams/ai_seo_audit_team/README.md": {
+    "mtime": 1795962075.2800717,
+    "seen": 1795962089.702515,
+    "ast_hash": "93f5929a1d7e1f049f37b637c91e1b91",
+    "semantic_hash": ""
+  },
+  "data/catalog/readmes/advanced_ai_agents/multi_agent_apps/agent_teams/ai_services_agency/README.md": {
+    "mtime": 1795962075.280552,
+    "seen": 1795962089.7025173,
+    "ast_hash": "763f6a5024e73d8c7f829916caf503a2",
+    "semantic_hash": ""
+  },
+  "data/catalog/readmes/advanced_ai_agents/multi_agent_apps/agent_teams/ai_teaching_agent_team/README.md": {
+    "mtime": 1795962075.2811425,
+    "seen": 1795962089.7025197,
+    "ast_hash": "b98ebae9b940ef50b6af2cba74ee86c1",
+    "semantic_hash": ""
+  },
+  "data/catalog/readmes/advanced_ai_agents/multi_agent_apps/agent_teams/ai_travel_planner_agent_team/README.md": {
+    "mtime": 1795962075.2816284,
+    "seen": 1795962089.702522,
+    "ast_hash": "845801c2fe63885426d3885dbce3e9e1",
+    "semantic_hash": ""
+  },
+  "data/catalog/readmes/advanced_ai_agents/multi_agent_apps/agent_teams/ai_travel_planner_agent_team/backend/agents/README.md": {
+    "mtime": 1795962075.2820399,
+    "seen": 1795962089.702525,
+    "ast_hash": "eb6084b7c555a71b01cab2deb253ac69",
+    "semantic_hash": ""
+  },
+  "data/catalog/readmes/advanced_ai_agents/multi_agent_apps/agent_teams/ai_travel_planner_agent_team/client/README.md": {
+    "mtime": 1795962075.2825418,
+    "seen": 1795962089.7025268,
+    "ast_hash": "6e71b57518512307ac1602a2ffdb2477",
+    "semantic_hash": ""
+  },
+  "data/catalog/readmes/advanced_ai_agents/multi_agent_apps/agent_teams/ai_vc_due_diligence_agent_team/README.md": {
+    "mtime": 1795962075.2836783,
+    "seen": 1795962089.70253,
+    "ast_hash": "d29a9630ed63cadd19342cfa530538a2",
+    "semantic_hash": ""
+  },
+  "data/catalog/readmes/advanced_ai_agents/multi_agent_apps/agent_teams/llm_panel_agent_team/README.md": {
+    "mtime": 1795962075.2848477,
+    "seen": 1795962089.702532,
+    "ast_hash": "e6d70b5e9bbb342161d4f60e8e7535be",
+    "semantic_hash": ""
+  },
+  "data/catalog/readmes/advanced_ai_agents/multi_agent_apps/agent_teams/multimodal_coding_agent_team/README.md": {
+    "mtime": 1795962075.2854993,
+    "seen": 1795962089.7025344,
+    "ast_hash": "763e00eb4ea8becf6e07d084c614cd22",
+    "semantic_hash": ""
+  },
+  "data/catalog/readmes/advanced_ai_agents/multi_agent_apps/agent_teams/multimodal_design_agent_team/README.md": {
+    "mtime": 1795962075.2860026,
+    "seen": 1795962089.7025368,
+    "ast_hash": "4c7702fce3bf1e313554d3b2be08d60d",
+    "semantic_hash": ""
+  },
+  "data/catalog/readmes/advanced_ai_agents/multi_agent_apps/agent_teams/multimodal_uiux_feedback_agent_team/README.md": {
+    "mtime": 1795962075.6449032,
+    "seen": 1795962089.702539,
+    "ast_hash": "7d31e5f4860a44c35a8f976b0a93285f",
+    "semantic_hash": ""
+  },
+  "data/catalog/readmes/advanced_ai_agents/multi_agent_apps/ai_aqi_analysis_agent/README.md": {
+    "mtime": 1795962075.6464918,
+    "seen": 1795962089.7025416,
+    "ast_hash": "f53bd607d61fa41b6f208c7195f7936b",
+    "semantic_hash": ""
+  },
+  "data/catalog/readmes/advanced_ai_agents/multi_agent_apps/ai_codebase_migration_agent/README.md": {
+    "mtime": 1795962075.6474426,
+    "seen": 1795962089.702544,
+    "ast_hash": "cc4482cc842b6a48e160c12de1a20bc5",
+    "semantic_hash": ""
+  },
+  "data/catalog/readmes/advanced_ai_agents/multi_agent_apps/ai_domain_deep_research_agent/README.md": {
+    "mtime": 1795962075.6511157,
+    "seen": 1795962089.7025487,
+    "ast_hash": "9ee41bed5ed8f5f902552ae4a3e1bf80",
+    "semantic_hash": ""
+  },
+  "data/catalog/readmes/advanced_ai_agents/multi_agent_apps/ai_email_gtm_outreach_agent/README.md": {
+    "mtime": 1795962075.6516538,
+    "seen": 1795962089.7025511,
+    "ast_hash": "abbeff0899325cef5a2a0077b94b5300",
+    "semantic_hash": ""
+  },
+  "data/catalog/readmes/advanced_ai_agents/multi_agent_apps/ai_financial_coach_agent/README.md": {
+    "mtime": 1795962075.6521304,
+    "seen": 1795962089.7025535,
+    "ast_hash": "a59c160a6e8b919cf846cd973f3f22eb",
+    "semantic_hash": ""
+  },
+  "data/catalog/readmes/advanced_ai_agents/multi_agent_apps/ai_home_renovation_agent/README.md": {
+    "mtime": 1795962075.652689,
+    "seen": 1795962089.7025564,
+    "ast_hash": "d0a44776c856dda3cfa536a95f981821",
+    "semantic_hash": ""
+  },
+  "data/catalog/readmes/advanced_ai_agents/multi_agent_apps/ai_mental_wellbeing_agent/README.md": {
+    "mtime": 1795962075.653084,
+    "seen": 1795962089.7025585,
+    "ast_hash": "f7edf20d1b14665f3bb2b24aac6f97b1",
+    "semantic_hash": ""
+  },
+  "data/catalog/readmes/advanced_ai_agents/multi_agent_apps/ai_negotiation_battle_simulator/README.md": {
+    "mtime": 1795962075.6535566,
+    "seen": 1795962089.7025614,
+    "ast_hash": "805a4d517e20cd0564d6dba31c9cbd2d",
+    "semantic_hash": ""
+  },
+  "data/catalog/readmes/advanced_ai_agents/multi_agent_apps/ai_news_and_podcast_agents/readme.md": {
+    "mtime": 1795962075.6539743,
+    "seen": 1795962089.7025635,
+    "ast_hash": "9048bde55f293eea7a3e46b32f63966d",
+    "semantic_hash": ""
+  },
+  "data/catalog/readmes/advanced_ai_agents/multi_agent_apps/ai_news_and_podcast_agents/web/readme.md": {
+    "mtime": 1795962075.6543767,
+    "seen": 1795962089.702566,
+    "ast_hash": "9ac6c7e4203dacafaad059f1d377f459",
+    "semantic_hash": ""
+  },
+  "data/catalog/readmes/advanced_ai_agents/multi_agent_apps/ai_self_evolving_agent/README.md": {
+    "mtime": 1795962075.6548657,
+    "seen": 1795962089.7025683,
+    "ast_hash": "6fb857750a74fca078080c2153dfbcb7",
+    "semantic_hash": ""
+  },
+  "data/catalog/readmes/advanced_ai_agents/multi_agent_apps/ai_speech_trainer_agent/README.md": {
+    "mtime": 1795962075.9884129,
+    "seen": 1795962089.702571,
+    "ast_hash": "07096dc821e3d5070d6287d295412db8",
+    "semantic_hash": ""
+  },
+  "data/catalog/readmes/advanced_ai_agents/multi_agent_apps/devpulse_ai/README.md": {
+    "mtime": 1795962075.9898214,
+    "seen": 1795962089.7025733,
+    "ast_hash": "61562eb62580f46a4c324d906c19ef56",
+    "semantic_hash": ""
+  },
+  "data/catalog/readmes/advanced_ai_agents/multi_agent_apps/multi_agent_researcher/README.md": {
+    "mtime": 1795962075.9903708,
+    "seen": 1795962089.7025757,
+    "ast_hash": "a438bfbfabc0dc60a437ef15ff21e6b1",
+    "semantic_hash": ""
+  },
+  "data/catalog/readmes/advanced_ai_agents/multi_agent_apps/multi_agent_trust_layer/README.md": {
+    "mtime": 1795962075.9908109,
+    "seen": 1795962089.702578,
+    "ast_hash": "2688af141902b96cdcd9b07170b1ffb8",
+    "semantic_hash": ""
+  },
+  "data/catalog/readmes/advanced_ai_agents/multi_agent_apps/product_launch_intelligence_agent/README.md": {
+    "mtime": 1795962076.0154104,
+    "seen": 1795962089.7025805,
+    "ast_hash": "3f0ff4689766ed6a5c5c5cd32b19f2f7",
+    "semantic_hash": ""
+  },
+  "data/catalog/readmes/advanced_ai_agents/multi_agent_apps/trust_gated_agent_team/README.md": {
+    "mtime": 1795962076.0424082,
+    "seen": 1795962089.7025828,
+    "ast_hash": "822a4035759e4afe99ad8390f6781e39",
+    "semantic_hash": ""
+  },
+  "data/catalog/readmes/advanced_ai_agents/single_agent_apps/ai_agent_governance/README.md": {
+    "mtime": 1795962076.0434082,
+    "seen": 1795962089.702586,
+    "ast_hash": "f9dc9f8608a46c32ff40d4ab4c29cff8",
+    "semantic_hash": ""
+  },
+  "data/catalog/readmes/advanced_ai_agents/single_agent_apps/ai_consultant_agent/README.md": {
+    "mtime": 1795962076.057877,
+    "seen": 1795962089.7025876,
+    "ast_hash": "584cf8dbbcd95ee476f1aacd8467db37",
+    "semantic_hash": ""
+  },
+  "data/catalog/readmes/advanced_ai_agents/single_agent_apps/ai_customer_support_agent/README.md": {
+    "mtime": 1795962076.0583174,
+    "seen": 1795962089.7025905,
+    "ast_hash": "387e325b2de639f3e4858720ab4c0455",
+    "semantic_hash": ""
+  },
+  "data/catalog/readmes/advanced_ai_agents/single_agent_apps/ai_deep_research_agent/README.md": {
+    "mtime": 1795962076.0587666,
+    "seen": 1795962089.7025926,
+    "ast_hash": "0ef4ebd5455b82ab9796927c6880951c",
+    "semantic_hash": ""
+  },
+  "data/catalog/readmes/advanced_ai_agents/single_agent_apps/ai_email_gtm_reachout_agent/README.md": {
+    "mtime": 1795962076.0593157,
+    "seen": 1795962089.7025948,
+    "ast_hash": "4e604b81564139d424e7005f91669151",
+    "semantic_hash": ""
+  },
+  "data/catalog/readmes/advanced_ai_agents/single_agent_apps/ai_fraud_investigation_agent/README.md": {
+    "mtime": 1795962076.0597534,
+    "seen": 1795962089.7025976,
+    "ast_hash": "5bf96f259bda6a95cbb7de1bc0180fd2",
+    "semantic_hash": ""
+  },
+  "data/catalog/readmes/advanced_ai_agents/single_agent_apps/ai_health_fitness_agent/README.md": {
+    "mtime": 1795962076.4913695,
+    "seen": 1795962089.7026,
+    "ast_hash": "f141fdbed4785103134fbdf2aabc5ada",
+    "semantic_hash": ""
+  },
+  "data/catalog/readmes/advanced_ai_agents/single_agent_apps/ai_investment_agent/README.md": {
+    "mtime": 1795962076.4940982,
+    "seen": 1795962089.7026021,
+    "ast_hash": "0454995f0cfc76f53741d54ac7de4ba8",
+    "semantic_hash": ""
+  },
+  "data/catalog/readmes/advanced_ai_agents/single_agent_apps/ai_journalist_agent/README.md": {
+    "mtime": 1795962076.4946935,
+    "seen": 1795962089.7026045,
+    "ast_hash": "0c687b267f088e0a83215eda1deb7b9d",
+    "semantic_hash": ""
+  },
+  "data/catalog/readmes/advanced_ai_agents/single_agent_apps/ai_meeting_agent/README.md": {
+    "mtime": 1795962076.4951952,
+    "seen": 1795962089.702607,
+    "ast_hash": "f11c21860287cffc0e957fbc7c84c057",
+    "semantic_hash": ""
+  },
+  "data/catalog/readmes/advanced_ai_agents/single_agent_apps/ai_movie_production_agent/README.md": {
+    "mtime": 1795962076.4956646,
+    "seen": 1795962089.7026093,
+    "ast_hash": "8fe41890b6df764391b38c8279453e82",
+    "semantic_hash": ""
+  },
+  "data/catalog/readmes/advanced_ai_agents/single_agent_apps/ai_personal_finance_agent/README.md": {
+    "mtime": 1795962076.4960084,
+    "seen": 1795962089.7026117,
+    "ast_hash": "ac62a5885dfb34da42da472db68393d0",
+    "semantic_hash": ""
+  },
+  "data/catalog/readmes/advanced_ai_agents/single_agent_apps/ai_recipe_meal_planning_agent/README.md": {
+    "mtime": 1795962076.496458,
+    "seen": 1795962089.702614,
+    "ast_hash": "32b18466c8f59e2236db63a52daf82d4",
+    "semantic_hash": ""
+  },
+  "data/catalog/readmes/advanced_ai_agents/single_agent_apps/ai_startup_insight_fire1_agent/README.md": {
+    "mtime": 1795962076.4968944,
+    "seen": 1795962089.7026167,
+    "ast_hash": "7c354a379f99d621a8b4836baee844e9",
+    "semantic_hash": ""
+  },
+  "data/catalog/readmes/advanced_ai_agents/single_agent_apps/ai_system_architect_r1/README.md": {
+    "mtime": 1795962076.4972622,
+    "seen": 1795962089.7026188,
+    "ast_hash": "8ef0fa1832b281a8fb23d8b8c4351a1e",
+    "semantic_hash": ""
+  },
+  "data/catalog/readmes/advanced_ai_agents/single_agent_apps/earnings_call_analyst_agent/README.md": {
+    "mtime": 1795962076.4977117,
+    "seen": 1795962089.7026215,
+    "ast_hash": "2b6b7145ff4a3e6830f50996d74c777e",
+    "semantic_hash": ""
+  },
+  "data/catalog/readmes/advanced_ai_agents/single_agent_apps/research_agent_gemini_interaction_api/README.md": {
+    "mtime": 1795962076.4980462,
+    "seen": 1795962089.7026238,
+    "ast_hash": "df65909ed6c6ad1b567c6723324ec53c",
+    "semantic_hash": ""
+  },
+  "data/catalog/readmes/advanced_ai_agents/single_agent_apps/windows_use_autonomous_agent/README.md": {
+    "mtime": 1795962076.4984894,
+    "seen": 1795962089.702626,
+    "ast_hash": "7f1873845265265fc04f2a11836dbc1c",
+    "semantic_hash": ""
+  },
+  "data/catalog/readmes/advanced_llm_apps/chat-with-tarots/README.md": {
+    "mtime": 1795962077.031323,
+    "seen": 1795962089.7026286,
+    "ast_hash": "6392aaaf4986229a8ef840e5f611f1e1",
+    "semantic_hash": ""
+  },
+  "data/catalog/readmes/advanced_llm_apps/chat_with_X_tutorials/chat_with_github/README.md": {
+    "mtime": 1795962077.0339837,
+    "seen": 1795962089.702631,
+    "ast_hash": "577cf3b962d5093cfaf18bb09bf2a9b8",
+    "semantic_hash": ""
+  },
+  "data/catalog/readmes/advanced_llm_apps/chat_with_X_tutorials/chat_with_gmail/README.md": {
+    "mtime": 1795962077.034338,
+    "seen": 1795962089.7026336,
+    "ast_hash": "06195e3a9aad0b94c0d18046220d19ff",
+    "semantic_hash": ""
+  },
+  "data/catalog/readmes/advanced_llm_apps/chat_with_X_tutorials/chat_with_pdf/README.md": {
+    "mtime": 1795962077.0347562,
+    "seen": 1795962089.702636,
+    "ast_hash": "0b85df89caf613934aa479d5af6ff904",
+    "semantic_hash": ""
+  },
+  "data/catalog/readmes/advanced_llm_apps/chat_with_X_tutorials/chat_with_research_papers/README.md": {
+    "mtime": 1795962077.03512,
+    "seen": 1795962089.7026384,
+    "ast_hash": "fa9a740c37a2fb091d0d19d676b54cb3",
+    "semantic_hash": ""
+  },
+  "data/catalog/readmes/advanced_llm_apps/chat_with_X_tutorials/chat_with_substack/README.md": {
+    "mtime": 1795962077.0356486,
+    "seen": 1795962089.702641,
+    "ast_hash": "cd7bad66bc929e4b556122f5d9633d09",
+    "semantic_hash": ""
+  },
+  "data/catalog/readmes/advanced_llm_apps/chat_with_X_tutorials/chat_with_youtube_videos/README.md": {
+    "mtime": 1795962077.0360491,
+    "seen": 1795962089.7026432,
+    "ast_hash": "277d5e703b196928f0fda1a8ceb3e164",
+    "semantic_hash": ""
+  },
+  "data/catalog/readmes/advanced_llm_apps/chat_with_X_tutorials/streaming_ai_chatbot/README.md": {
+    "mtime": 1795962077.0364664,
+    "seen": 1795962089.702646,
+    "ast_hash": "34d1c420d204e8c6f0ce25d736892558",
+    "semantic_hash": ""
+  },
+  "data/catalog/readmes/advanced_llm_apps/cursor_ai_experiments/llm_router_app/README.md": {
+    "mtime": 1795962077.0368366,
+    "seen": 1795962089.7026484,
+    "ast_hash": "0e17389d29dc5cf5bc2a56f3cd98c1cd",
+    "semantic_hash": ""
+  },
+  "data/catalog/readmes/advanced_llm_apps/cursor_ai_experiments/local_chatgpt_clone/README.md": {
+    "mtime": 1795962077.0371742,
+    "seen": 1795962089.7026508,
+    "ast_hash": "2c21c9fa328d8915dd45509d9fa3459b",
+    "semantic_hash": ""
+  },
+  "data/catalog/readmes/advanced_llm_apps/excaliflow/README.md": {
+    "mtime": 1795962077.0375867,
+    "seen": 1795962089.7026536,
+    "ast_hash": "852ed63827d24094d4d76a51b35e23cb",
+    "semantic_hash": ""
+  },
+  "data/catalog/readmes/advanced_llm_apps/gpt_oss_critique_improvement_loop/README.md": {
+    "mtime": 1795962077.0379355,
+    "seen": 1795962089.7026563,
+    "ast_hash": "1d266fbf277758b9b42033436edad85e",
+    "semantic_hash": ""
+  },
+  "data/catalog/readmes/advanced_llm_apps/llm_apps_with_memory_tutorials/adk_career_coach_agent_memory/README.md": {
+    "mtime": 1795962077.53628,
+    "seen": 1795962089.7026587,
+    "ast_hash": "be1e58efed06172a761ea7c849398bfa",
+    "semantic_hash": ""
+  },
+  "data/catalog/readmes/advanced_llm_apps/llm_apps_with_memory_tutorials/ai_arxiv_agent_memory/README.md": {
+    "mtime": 1795962077.5402796,
+    "seen": 1795962089.7026608,
+    "ast_hash": "2cd3f9ff6f0b7185dfbc34538a10fe43",
+    "semantic_hash": ""
+  },
+  "data/catalog/readmes/advanced_llm_apps/llm_apps_with_memory_tutorials/ai_travel_agent_memory/README.md": {
+    "mtime": 1795962077.5408535,
+    "seen": 1795962089.7026637,
+    "ast_hash": "174d91a7c8d909dd02c149849ad22d68",
+    "semantic_hash": ""
+  },
+  "data/catalog/readmes/advanced_llm_apps/llm_apps_with_memory_tutorials/llm_app_personalized_memory/README.md": {
+    "mtime": 1795962077.5416777,
+    "seen": 1795962089.7026663,
+    "ast_hash": "1e2ac5f440e05e70444f26abb707deed",
+    "semantic_hash": ""
+  },
+  "data/catalog/readmes/advanced_llm_apps/llm_apps_with_memory_tutorials/local_chatgpt_with_memory/README.md": {
+    "mtime": 1795962077.542157,
+    "seen": 1795962089.7026684,
+    "ast_hash": "d42c45dfb6883a465c96335410430168",
+    "semantic_hash": ""
+  },
+  "data/catalog/readmes/advanced_llm_apps/llm_apps_with_memory_tutorials/multi_llm_memory/README.md": {
+    "mtime": 1795962077.5426023,
+    "seen": 1795962089.7026708,
+    "ast_hash": "dae99eebc550154b0aea271416ae29b7",
+    "semantic_hash": ""
+  },
+  "data/catalog/readmes/advanced_llm_apps/llm_finetuning_tutorials/gemma3_finetuning/README.md": {
+    "mtime": 1795962077.542966,
+    "seen": 1795962089.7026732,
+    "ast_hash": "5b7484f2a645b9140eb963f53338f4d2",
+    "semantic_hash": ""
+  },
+  "data/catalog/readmes/advanced_llm_apps/llm_finetuning_tutorials/llama3.2_finetuning/README.md": {
+    "mtime": 1795962077.5432794,
+    "seen": 1795962089.7026758,
+    "ast_hash": "f7d786d76d4c62350379f6e5cfbe250b",
+    "semantic_hash": ""
+  },
+  "data/catalog/readmes/advanced_llm_apps/llm_optimization_tools/README.md": {
+    "mtime": 1795962077.5437136,
+    "seen": 1795962089.702678,
+    "ast_hash": "062667f93c279f7c1dbcdc46bcda8fc7",
+    "semantic_hash": ""
+  },
+  "data/catalog/readmes/advanced_llm_apps/llm_optimization_tools/headroom_context_optimization/README.md": {
+    "mtime": 1795962077.5440798,
+    "seen": 1795962089.7026803,
+    "ast_hash": "ebe84d1cc37a190133d018d2ebaa6063",
+    "semantic_hash": ""
+  },
+  "data/catalog/readmes/advanced_llm_apps/llm_optimization_tools/toonify_token_optimization/README.md": {
+    "mtime": 1795962077.5445166,
+    "seen": 1795962089.702683,
+    "ast_hash": "d6ba5e45abe0430edf9c373fa232b647",
+    "semantic_hash": ""
+  },
+  "data/catalog/readmes/advanced_llm_apps/multimodal_video_moment_finder/README.md": {
+    "mtime": 1795962077.5449362,
+    "seen": 1795962089.702685,
+    "ast_hash": "d6eaaf9bd2097a3bc206b9556adf4a20",
+    "semantic_hash": ""
+  },
+  "data/catalog/readmes/advanced_llm_apps/multimodal_video_moment_finder/frontend/README.md": {
+    "mtime": 1795962077.9182472,
+    "seen": 1795962089.7026877,
+    "ast_hash": "f15aaa42d5d299d091b1171097ea56ad",
+    "semantic_hash": ""
+  },
+  "data/catalog/readmes/advanced_llm_apps/needle/README.md": {
+    "mtime": 1795962077.919168,
+    "seen": 1795962089.7026901,
+    "ast_hash": "3fa24ed5410e2806c855faaf914669aa",
+    "semantic_hash": ""
+  },
+  "data/catalog/readmes/advanced_llm_apps/resume_job_matcher/README.md": {
+    "mtime": 1795962077.919714,
+    "seen": 1795962089.7026923,
+    "ast_hash": "2a7599c95f88215a51cb1d5d508533e4",
+    "semantic_hash": ""
+  },
+  "data/catalog/readmes/advanced_llm_apps/ripple/README.md": {
+    "mtime": 1795962077.9200778,
+    "seen": 1795962089.7026947,
+    "ast_hash": "8db039c36a35be1aa2affa208b9b78e9",
+    "semantic_hash": ""
+  },
+  "data/catalog/readmes/advanced_llm_apps/take-back-your-tv/README.md": {
+    "mtime": 1795962077.9205556,
+    "seen": 1795962089.7026975,
+    "ast_hash": "f2af29d7748974f011fbfd3cd268837c",
+    "semantic_hash": ""
+  },
+  "data/catalog/readmes/advanced_llm_apps/thinkpath_chatbot_app/README.md": {
+    "mtime": 1795962077.9209225,
+    "seen": 1795962089.7027001,
+    "ast_hash": "37c720a8b18bd11f52de963ffd1632db",
+    "semantic_hash": ""
+  },
+  "data/catalog/readmes/agent_skills/README.md": {
+    "mtime": 1795962077.9213154,
+    "seen": 1795962089.7027023,
+    "ast_hash": "22760afc6c72fc7611b64a41e4a1ab2c",
+    "semantic_hash": ""
+  },
+  "data/catalog/readmes/agent_skills/advisor-orchestrator-worker/README.md": {
+    "mtime": 1795962077.9264555,
+    "seen": 1795962089.7027047,
+    "ast_hash": "b3c66078071f09ef6908b9aabe443111",
+    "semantic_hash": ""
+  },
+  "data/catalog/readmes/agent_skills/commit-archaeologist/README.md": {
+    "mtime": 1795962077.9272466,
+    "seen": 1795962089.7027073,
+    "ast_hash": "cc80eff331111243dde54947d76f1ac1",
+    "semantic_hash": ""
+  },
+  "data/catalog/readmes/agent_skills/dependency-doctor/README.md": {
+    "mtime": 1795962077.9282465,
+    "seen": 1795962089.7027094,
+    "ast_hash": "46300ff08aa2e0b22110546c828621e4",
+    "semantic_hash": ""
+  },
+  "data/catalog/readmes/agent_skills/evals/README.md": {
+    "mtime": 1795962077.9294508,
+    "seen": 1795962089.7027118,
+    "ast_hash": "8711dc705dd6c90f7b53a7cf557a18c9",
+    "semantic_hash": ""
+  },
+  "data/catalog/readmes/agent_skills/first-reader/README.md": {
+    "mtime": 1795962077.9300163,
+    "seen": 1795962089.7027144,
+    "ast_hash": "6366e898d895b6dfd3ca527548a5dcd4",
+    "semantic_hash": ""
+  },
+  "data/catalog/readmes/agent_skills/project-graveyard/README.md": {
+    "mtime": 1795962078.4572017,
+    "seen": 1795962089.7027166,
+    "ast_hash": "6566aa4b0faf869c90bd4d28feaf9da9",
+    "semantic_hash": ""
+  },
+  "data/catalog/readmes/agent_skills/scope-creep-detector/README.md": {
+    "mtime": 1795962078.464201,
+    "seen": 1795962089.7027192,
+    "ast_hash": "16f8a2183deeec6c937f48771d5a6b54",
+    "semantic_hash": ""
+  },
+  "data/catalog/readmes/agent_skills/self-improving-agent-skills/README.md": {
+    "mtime": 1795962078.4662008,
+    "seen": 1795962089.7027216,
+    "ast_hash": "84e0ca006ec872fc3cb8252dc1914234",
+    "semantic_hash": ""
+  },
+  "data/catalog/readmes/agent_skills/thinking-out-loud/README.md": {
+    "mtime": 1795962078.4672434,
+    "seen": 1795962089.7027237,
+    "ast_hash": "51ae9f740aa49316a26b7128b254d1aa",
+    "semantic_hash": ""
+  },
+  "data/catalog/readmes/ai_agent_framework_crash_course/google_adk_crash_course/1_starter_agent/README.md": {
+    "mtime": 1795962078.4677343,
+    "seen": 1795962089.7027261,
+    "ast_hash": "bd676b2ec686af659aeec46a28b38121",
+    "semantic_hash": ""
+  },
+  "data/catalog/readmes/ai_agent_framework_crash_course/google_adk_crash_course/2_model_agnostic_agent/README.md": {
+    "mtime": 1795962078.4680982,
+    "seen": 1795962089.7027285,
+    "ast_hash": "a4a40852fcf0c93a96ec7967b401fe60",
+    "semantic_hash": ""
+  },
+  "data/catalog/readmes/ai_agent_framework_crash_course/google_adk_crash_course/3_structured_output_agent/3_1_customer_support_ticket_agent/README.md": {
+    "mtime": 1795962078.4685578,
+    "seen": 1795962089.702731,
+    "ast_hash": "f7e2a212a4fb6f82fd8964a1ee78880f",
+    "semantic_hash": ""
+  },
+  "data/catalog/readmes/ai_agent_framework_crash_course/google_adk_crash_course/3_structured_output_agent/3_2_email_agent/README.md": {
+    "mtime": 1795962078.4689088,
+    "seen": 1795962089.7027338,
+    "ast_hash": "d88b75fa8b925a7f0686d8f42a4210d8",
+    "semantic_hash": ""
+  },
+  "data/catalog/readmes/ai_agent_framework_crash_course/google_adk_crash_course/3_structured_output_agent/README.md": {
+    "mtime": 1795962078.4692528,
+    "seen": 1795962089.7027361,
+    "ast_hash": "3178357e679b69dc0277296c88358206",
+    "semantic_hash": ""
+  },
+  "data/catalog/readmes/ai_agent_framework_crash_course/google_adk_crash_course/4_tool_using_agent/4_1_builtin_tools/README.md": {
+    "mtime": 1795962078.4696953,
+    "seen": 1795962089.7027388,
+    "ast_hash": "1a7a0b23a08cd8dbd1b3a056e46278de",
+    "semantic_hash": ""
+  },
+  "data/catalog/readmes/ai_agent_framework_crash_course/google_adk_crash_course/4_tool_using_agent/4_2_function_tools/README.md": {
+    "mtime": 1795962078.4700704,
+    "seen": 1795962089.702741,
+    "ast_hash": "813e03be0746d352c54bf7f662491283",
+    "semantic_hash": ""
+  },
+  "data/catalog/readmes/ai_agent_framework_crash_course/google_adk_crash_course/4_tool_using_agent/4_3_thirdparty_tools/README.md": {
+    "mtime": 1795962078.4705179,
+    "seen": 1795962089.7027438,
+    "ast_hash": "ee51b5c28a9bc5bdd8d53c99b0fa6cf1",
+    "semantic_hash": ""
+  },
+  "data/catalog/readmes/ai_agent_framework_crash_course/google_adk_crash_course/4_tool_using_agent/4_4_mcp_tools/README.md": {
+    "mtime": 1795962078.8451688,
+    "seen": 1795962089.7027464,
+    "ast_hash": "8a4e90904b26ea7054f78a3e596bfb0c",
+    "semantic_hash": ""
+  },
+  "data/catalog/readmes/ai_agent_framework_crash_course/google_adk_crash_course/4_tool_using_agent/4_4_mcp_tools/filesystem_agent/README.md": {
+    "mtime": 1795962078.846903,
+    "seen": 1795962089.7027488,
+    "ast_hash": "8b2e3d1bffeb51a4d2641cee63a459a5",
+    "semantic_hash": ""
+  },
+  "data/catalog/readmes/ai_agent_framework_crash_course/google_adk_crash_course/4_tool_using_agent/4_4_mcp_tools/firecrawl_agent/README.md": {
+    "mtime": 1795962078.848024,
+    "seen": 1795962089.702751,
+    "ast_hash": "f8d39ce1e6801db77f0e45bb332c8152",
+    "semantic_hash": ""
+  },
+  "data/catalog/readmes/ai_agent_framework_crash_course/google_adk_crash_course/4_tool_using_agent/README.md": {
+    "mtime": 1795962078.8489265,
+    "seen": 1795962089.7027535,
+    "ast_hash": "8adfad39b59313d72d4307261167a782",
+    "semantic_hash": ""
+  },
+  "data/catalog/readmes/ai_agent_framework_crash_course/google_adk_crash_course/5_memory_agent/5_1_in_memory_conversation_agent/README.md": {
+    "mtime": 1795962078.8494322,
+    "seen": 1795962089.702756,
+    "ast_hash": "d9032cb0ac2d1d1af340705b54b607c7",
+    "semantic_hash": ""
+  },
+  "data/catalog/readmes/ai_agent_framework_crash_course/google_adk_crash_course/5_memory_agent/5_2_persistent_conversation_agent/README.md": {
+    "mtime": 1795962078.8498962,
+    "seen": 1795962089.702758,
+    "ast_hash": "b72d453cae4d89a5143d915ec19183c3",
+    "semantic_hash": ""
+  },
+  "data/catalog/readmes/ai_agent_framework_crash_course/google_adk_crash_course/5_memory_agent/README.md": {
+    "mtime": 1795962078.8501685,
+    "seen": 1795962089.702761,
+    "ast_hash": "97fabc33880c6ac6a0c664f085d486eb",
+    "semantic_hash": ""
+  },
+  "data/catalog/readmes/ai_agent_framework_crash_course/google_adk_crash_course/6_callbacks/6_1_agent_lifecycle_callbacks/README.md": {
+    "mtime": 1795962078.8508613,
+    "seen": 1795962089.7027633,
+    "ast_hash": "25a29a034f194b21f9e4d6dddaf6c404",
+    "semantic_hash": ""
+  },
+  "data/catalog/readmes/ai_agent_framework_crash_course/google_adk_crash_course/6_callbacks/6_2_llm_interaction_callbacks/README.md": {
+    "mtime": 1795962078.8512373,
+    "seen": 1795962089.7027655,
+    "ast_hash": "57900e7a05eedbca6c83b581a1bd0881",
+    "semantic_hash": ""
+  },
+  "data/catalog/readmes/ai_agent_framework_crash_course/google_adk_crash_course/6_callbacks/6_3_tool_execution_callbacks/README.md": {
+    "mtime": 1795962078.851711,
+    "seen": 1795962089.702768,
+    "ast_hash": "a4cb1fcd1d7948976c7631d5a18331b8",
+    "semantic_hash": ""
+  },
+  "data/catalog/readmes/ai_agent_framework_crash_course/google_adk_crash_course/6_callbacks/README.md": {
+    "mtime": 1795962078.8520868,
+    "seen": 1795962089.7027705,
+    "ast_hash": "a13749d3e0864630812bd31a09709b6b",
+    "semantic_hash": ""
+  },
+  "data/catalog/readmes/ai_agent_framework_crash_course/google_adk_crash_course/7_plugins/README.md": {
+    "mtime": 1795962078.8525221,
+    "seen": 1795962089.7027733,
+    "ast_hash": "a75e78cb19268925cfa4a76b4aa29c52",
+    "semantic_hash": ""
+  },
+  "data/catalog/readmes/ai_agent_framework_crash_course/google_adk_crash_course/8_simple_multi_agent/README.md": {
+    "mtime": 1795962079.2151377,
+    "seen": 1795962089.7027757,
+    "ast_hash": "3c94209ca1efa95cd2ba74b36a7eb48f",
+    "semantic_hash": ""
+  },
+  "data/catalog/readmes/ai_agent_framework_crash_course/google_adk_crash_course/9_multi_agent_patterns/9_1_sequential_agent/README.md": {
+    "mtime": 1795962079.2181633,
+    "seen": 1795962089.7027783,
+    "ast_hash": "1f68d11cbb750c1abcf523d3319068a3",
+    "semantic_hash": ""
+  },
+  "data/catalog/readmes/ai_agent_framework_crash_course/google_adk_crash_course/9_multi_agent_patterns/9_2_loop_agent/README.md": {
+    "mtime": 1795962079.2191374,
+    "seen": 1795962089.7027807,
+    "ast_hash": "dc3c8f9e74ef6944e5e48ffcc8341442",
+    "semantic_hash": ""
+  },
+  "data/catalog/readmes/ai_agent_framework_crash_course/google_adk_crash_course/9_multi_agent_patterns/9_3_parallel_agent/README.md": {
+    "mtime": 1795962079.220205,
+    "seen": 1795962089.7027836,
+    "ast_hash": "fdc9a8526fc48d1a1dd04de90507383b",
+    "semantic_hash": ""
+  },
+  "data/catalog/readmes/ai_agent_framework_crash_course/google_adk_crash_course/README.md": {
+    "mtime": 1795962079.2207377,
+    "seen": 1795962089.7027857,
+    "ast_hash": "3890f997db104d5de04ceaf6f45217d4",
+    "semantic_hash": ""
+  },
+  "data/catalog/readmes/ai_agent_framework_crash_course/google_adk_crash_course/adk_yaml_examples/multi_agent_web_research_team/README.md": {
+    "mtime": 1795962079.2211373,
+    "seen": 1795962089.7027884,
+    "ast_hash": "a19ac86d8c3561a3d669287fe71e0a44",
+    "semantic_hash": ""
+  },
+  "data/catalog/readmes/ai_agent_framework_crash_course/openai_sdk_crash_course/10_tracing_observability/10_1_default_tracing/README.md": {
+    "mtime": 1795962079.2218251,
+    "seen": 1795962089.7027907,
+    "ast_hash": "20f8bc65c36ff829422155f9c7ae2ed1",
+    "semantic_hash": ""
+  },
+  "data/catalog/readmes/ai_agent_framework_crash_course/openai_sdk_crash_course/10_tracing_observability/10_2_custom_tracing/README.md": {
+    "mtime": 1795962079.2332053,
+    "seen": 1795962089.7027934,
+    "ast_hash": "c3b08fea7d29707ad7253a5c688ce25f",
+    "semantic_hash": ""
+  },
+  "data/catalog/readmes/ai_agent_framework_crash_course/openai_sdk_crash_course/10_tracing_observability/README.md": {
+    "mtime": 1795962079.233741,
+    "seen": 1795962089.7027957,
+    "ast_hash": "7d4686baa49f44940b8922b7e9e320db",
+    "semantic_hash": ""
+  },
+  "data/catalog/readmes/ai_agent_framework_crash_course/openai_sdk_crash_course/11_voice/README.md": {
+    "mtime": 1795962079.234136,
+    "seen": 1795962089.7027981,
+    "ast_hash": "618f9382abac02e598b0376e48e1cabb",
+    "semantic_hash": ""
+  },
+  "data/catalog/readmes/ai_agent_framework_crash_course/openai_sdk_crash_course/11_voice/realtime/README.md": {
+    "mtime": 1795962079.234798,
+    "seen": 1795962089.7028008,
+    "ast_hash": "bc8f5953a0fcff7a867892c5fbb2e09f",
+    "semantic_hash": ""
+  },
+  "data/catalog/readmes/ai_agent_framework_crash_course/openai_sdk_crash_course/11_voice/static/README.md": {
+    "mtime": 1795962079.2352366,
+    "seen": 1795962089.702803,
+    "ast_hash": "5993f18deb280ad9992d4a0ddb8acf32",
+    "semantic_hash": ""
+  },
+  "data/catalog/readmes/ai_agent_framework_crash_course/openai_sdk_crash_course/11_voice/streamed/README.md": {
+    "mtime": 1795962079.5751076,
+    "seen": 1795962089.7028053,
+    "ast_hash": "7c5ffbe7f9a067249e1f03cf7900c4e6",
+    "semantic_hash": ""
+  },
+  "data/catalog/readmes/ai_agent_framework_crash_course/openai_sdk_crash_course/1_starter_agent/1_personal_assistant_agent/README.md": {
+    "mtime": 1795962079.5791073,
+    "seen": 1795962089.702808,
+    "ast_hash": "9d48c3946b032c028edda5bdd11c395e",
+    "semantic_hash": ""
+  },
+  "data/catalog/readmes/ai_agent_framework_crash_course/openai_sdk_crash_course/1_starter_agent/README.md": {
+    "mtime": 1795962079.5805805,
+    "seen": 1795962089.7028103,
+    "ast_hash": "d4b40d58fd0177ef3756fa7fd9769801",
+    "semantic_hash": ""
+  },
+  "data/catalog/readmes/ai_agent_framework_crash_course/openai_sdk_crash_course/2_structured_output_agent/2_1_support_ticket_agent/README.md": {
+    "mtime": 1795962079.5811567,
+    "seen": 1795962089.7028127,
+    "ast_hash": "c26c311d8ffe21b9acac7fb9d9e6eb59",
+    "semantic_hash": ""
+  },
+  "data/catalog/readmes/ai_agent_framework_crash_course/openai_sdk_crash_course/2_structured_output_agent/2_2_product_review_agent/README.md": {
+    "mtime": 1795962079.5818686,
+    "seen": 1795962089.702815,
+    "ast_hash": "0de84da88914c3923e31250f0aa047e5",
+    "semantic_hash": ""
+  },
+  "data/catalog/readmes/ai_agent_framework_crash_course/openai_sdk_crash_course/2_structured_output_agent/README.md": {
+    "mtime": 1795962079.582107,
+    "seen": 1795962089.7028172,
+    "ast_hash": "b39f1bd2fd7cd933fe0ceb840ef34720",
+    "semantic_hash": ""
+  },
+  "data/catalog/readmes/ai_agent_framework_crash_course/openai_sdk_crash_course/3_tool_using_agent/3_1_function_tools/README.md": {
+    "mtime": 1795962079.582863,
+    "seen": 1795962089.7028198,
+    "ast_hash": "75bc59ea7541f7d7609f5c2343750b2d",
+    "semantic_hash": ""
+  },
+  "data/catalog/readmes/ai_agent_framework_crash_course/openai_sdk_crash_course/3_tool_using_agent/3_2_builtin_tools/README.md": {
+    "mtime": 1795962079.5877132,
+    "seen": 1795962089.7028222,
+    "ast_hash": "e373c2ba241ea1ef9d1438cb75f1d3d9",
+    "semantic_hash": ""
+  },
+  "data/catalog/readmes/ai_agent_framework_crash_course/openai_sdk_crash_course/3_tool_using_agent/3_3_agents_as_tools/README.md": {
+    "mtime": 1795962079.5881274,
+    "seen": 1795962089.7028244,
+    "ast_hash": "cc24a335a523fc2e7b32675e05142482",
+    "semantic_hash": ""
+  },
+  "data/catalog/readmes/ai_agent_framework_crash_course/openai_sdk_crash_course/3_tool_using_agent/README.md": {
+    "mtime": 1795962079.5887234,
+    "seen": 1795962089.7028272,
+    "ast_hash": "3d5098cc19c47e57f10dc707731fc107",
+    "semantic_hash": ""
+  },
+  "data/catalog/readmes/ai_agent_framework_crash_course/openai_sdk_crash_course/4_running_agents/4_1_execution_methods/README.md": {
+    "mtime": 1795962079.5892754,
+    "seen": 1795962089.7028296,
+    "ast_hash": "fbe8658892a6ed056750c7c7f7c0ce1b",
+    "semantic_hash": ""
+  },
+  "data/catalog/readmes/ai_agent_framework_crash_course/openai_sdk_crash_course/4_running_agents/4_2_conversation_management/README.md": {
+    "mtime": 1795962079.5991056,
+    "seen": 1795962089.702832,
+    "ast_hash": "9ff1be3a6a2de09d19427ae27c439a30",
+    "semantic_hash": ""
+  },
+  "data/catalog/readmes/ai_agent_framework_crash_course/openai_sdk_crash_course/4_running_agents/README.md": {
+    "mtime": 1795962079.9430766,
+    "seen": 1795962089.7028341,
+    "ast_hash": "a981d138d29510cf7e4f79c6985e1d1e",
+    "semantic_hash": ""
+  },
+  "data/catalog/readmes/ai_agent_framework_crash_course/openai_sdk_crash_course/5_context_management/README.md": {
+    "mtime": 1795962079.9451587,
+    "seen": 1795962089.7028368,
+    "ast_hash": "d46512ebe6ef2263f50c8ab365436b99",
+    "semantic_hash": ""
+  },
+  "data/catalog/readmes/ai_agent_framework_crash_course/openai_sdk_crash_course/6_guardrails_validation/README.md": {
+    "mtime": 1795962079.9590755,
+    "seen": 1795962089.7028391,
+    "ast_hash": "2676563804955871c3ee48f1ddc03dcb",
+    "semantic_hash": ""
+  },
+  "data/catalog/readmes/ai_agent_framework_crash_course/openai_sdk_crash_course/7_sessions/7_1_basic_sessions/README.md": {
+    "mtime": 1795962079.9600883,
+    "seen": 1795962089.7028413,
+    "ast_hash": "122a12ff4eb39a7e07b4b6880577989a",
+    "semantic_hash": ""
+  },
+  "data/catalog/readmes/ai_agent_framework_crash_course/openai_sdk_crash_course/7_sessions/7_2_memory_operations/README.md": {
+    "mtime": 1795962079.9604204,
+    "seen": 1795962089.702844,
+    "ast_hash": "b56759ba325f93404f95e3929d38cd37",
+    "semantic_hash": ""
+  },
+  "data/catalog/readmes/ai_agent_framework_crash_course/openai_sdk_crash_course/7_sessions/7_3_multi_sessions/README.md": {
+    "mtime": 1795962079.9608328,
+    "seen": 1795962089.7028463,
+    "ast_hash": "de09fcff840fb24fb9b18e3661c9c084",
+    "semantic_hash": ""
+  },
+  "data/catalog/readmes/ai_agent_framework_crash_course/openai_sdk_crash_course/7_sessions/README.md": {
+    "mtime": 1795962079.961159,
+    "seen": 1795962089.7028487,
+    "ast_hash": "fbeb25389376dcf25ae9767bcf3fca83",
+    "semantic_hash": ""
+  },
+  "data/catalog/readmes/ai_agent_framework_crash_course/openai_sdk_crash_course/8_handoffs_delegation/8_1_basic_handoffs/README.md": {
+    "mtime": 1795962079.9615355,
+    "seen": 1795962089.702851,
+    "ast_hash": "e4096afac916e64a85f7c6dad63cef67",
+    "semantic_hash": ""
+  },
+  "data/catalog/readmes/ai_agent_framework_crash_course/openai_sdk_crash_course/8_handoffs_delegation/8_2_advanced_handoffs/README.md": {
+    "mtime": 1795962079.9617536,
+    "seen": 1795962089.7028534,
+    "ast_hash": "05ec24f68e4a037fc9d40226fcc81897",
+    "semantic_hash": ""
+  },
+  "data/catalog/readmes/ai_agent_framework_crash_course/openai_sdk_crash_course/8_handoffs_delegation/README.md": {
+    "mtime": 1795962079.9619944,
+    "seen": 1795962089.7028556,
+    "ast_hash": "59ce9729c804799fe372fc03c0f8c6db",
+    "semantic_hash": ""
+  },
+  "data/catalog/readmes/ai_agent_framework_crash_course/openai_sdk_crash_course/9_multi_agent_orchestration/9_1_parallel_execution/README.md": {
+    "mtime": 1795962079.962422,
+    "seen": 1795962089.702858,
+    "ast_hash": "a7e430efe9b377e3a5a48d4d9e6e3603",
+    "semantic_hash": ""
+  },
+  "data/catalog/readmes/ai_agent_framework_crash_course/openai_sdk_crash_course/9_multi_agent_orchestration/9_2_agents_as_tools/README.md": {
+    "mtime": 1795962079.962673,
+    "seen": 1795962089.7028613,
+    "ast_hash": "3df11f9b27512830cf84a18b114fddc0",
+    "semantic_hash": ""
+  },
+  "data/catalog/readmes/ai_agent_framework_crash_course/openai_sdk_crash_course/9_multi_agent_orchestration/README.md": {
+    "mtime": 1795962080.2877574,
+    "seen": 1795962089.7028637,
+    "ast_hash": "6aeb64d6fa50c9a74a7dbf9d1aa9a1b8",
+    "semantic_hash": ""
+  },
+  "data/catalog/readmes/ai_agent_framework_crash_course/openai_sdk_crash_course/README.md": {
+    "mtime": 1795962080.2900758,
+    "seen": 1795962089.7028663,
+    "ast_hash": "3f32acab6f8ab403014b3b48ee7f5ab4",
+    "semantic_hash": ""
+  },
+  "data/catalog/readmes/always_on_agents/always_on_hn_briefing_agent/README.md": {
+    "mtime": 1795962080.2905624,
+    "seen": 1795962089.7028682,
+    "ast_hash": "efd5ae9746334c2d5a1a14825df9c782",
+    "semantic_hash": ""
+  },
+  "data/catalog/readmes/always_on_agents/release_radar_agent/README.md": {
+    "mtime": 1795962080.317273,
+    "seen": 1795962089.7028708,
+    "ast_hash": "504a16a6b131a5145ad1f6c89a3306b5",
+    "semantic_hash": ""
+  },
+  "data/catalog/readmes/generative_ui_agents/README.md": {
+    "mtime": 1795962080.3181925,
+    "seen": 1795962089.702873,
+    "ast_hash": "c905071c2194ef7e767743dac6127ccc",
+    "semantic_hash": ""
+  },
+  "data/catalog/readmes/generative_ui_agents/ai-dashboard-canvas-agent/README.md": {
+    "mtime": 1795962080.3256507,
+    "seen": 1795962089.7028756,
+    "ast_hash": "325055f23c56b871858eb9284c719024",
+    "semantic_hash": ""
+  },
+  "data/catalog/readmes/generative_ui_agents/ai-deep-research-agent/README.md": {
+    "mtime": 1795962080.3272343,
+    "seen": 1795962089.702878,
+    "ast_hash": "cc3f7e44ebdda8ac6ca15d43ec1a5c38",
+    "semantic_hash": ""
+  },
+  "data/catalog/readmes/generative_ui_agents/ai-financial-coach-agent/README.md": {
+    "mtime": 1795962080.3279111,
+    "seen": 1795962089.7028806,
+    "ast_hash": "cdf3873699691ee79417f409df1bc3dc",
+    "semantic_hash": ""
+  },
+  "data/catalog/readmes/generative_ui_agents/ai-knowledge-explorer/README.md": {
+    "mtime": 1795962080.3286045,
+    "seen": 1795962089.7028832,
+    "ast_hash": "bdd6c268aac85366cf97a3c45bccf012",
+    "semantic_hash": ""
+  },
+  "data/catalog/readmes/generative_ui_agents/ai-mcp-app-builder/README.md": {
+    "mtime": 1795962080.3291245,
+    "seen": 1795962089.7028856,
+    "ast_hash": "e60083b69302e3b4281409152107bbbb",
+    "semantic_hash": ""
+  },
+  "data/catalog/readmes/generative_ui_agents/ai-mcp-app-builder/apps/mcp-use-server/.agent/README.md": {
+    "mtime": 1795962080.353114,
+    "seen": 1795962089.702888,
+    "ast_hash": "c9a15b0571ca5c8be71d82512b9ee708",
+    "semantic_hash": ""
+  },
+  "data/catalog/readmes/generative_ui_agents/ai-mcp-app-builder/apps/mcp-use-server/.agent/skills/chatgpt-app-builder/evals/README.md": {
+    "mtime": 1795962080.353633,
+    "seen": 1795962089.7028902,
+    "ast_hash": "57346b3ebefaef8b2dfb2b9196ced572",
+    "semantic_hash": ""
+  },
+  "data/catalog/readmes/generative_ui_agents/ai-mcp-app-builder/apps/mcp-use-server/.agent/skills/mcp-builder/evals/README.md": {
+    "mtime": 1795962080.6527846,
+    "seen": 1795962089.7028928,
+    "ast_hash": "ea4b2909a42804a73748ca3146c5ad06",
+    "semantic_hash": ""
+  },
+  "data/catalog/readmes/generative_ui_agents/ai-mcp-app-builder/apps/mcp-use-server/README.md": {
+    "mtime": 1795962080.653204,
+    "seen": 1795962089.7028952,
+    "ast_hash": "1dc9bd412ae88fe517fd37413936c263",
+    "semantic_hash": ""
+  },
+  "data/catalog/readmes/generative_ui_agents/ai-mcp-app-builder/apps/threejs-server/README.md": {
+    "mtime": 1795962080.6990535,
+    "seen": 1795962089.7028973,
+    "ast_hash": "e16cd195b94d42ed133e37ec934faf20",
+    "semantic_hash": ""
+  },
+  "data/catalog/readmes/generative_ui_agents/ai-mcp-app-builder/apps/web/README.md": {
+    "mtime": 1795962080.6995025,
+    "seen": 1795962089.7029,
+    "ast_hash": "7f6e1d5aa21e27bdcfc19eaa42b2f5ac",
+    "semantic_hash": ""
+  },
+  "data/catalog/readmes/generative_ui_agents/ai-shadcn-component-generator/README.md": {
+    "mtime": 1795962080.699949,
+    "seen": 1795962089.7029023,
+    "ast_hash": "da489debb9cc8a8e5978fc93176386da",
+    "semantic_hash": ""
+  },
+  "data/catalog/readmes/generative_ui_agents/generative-ui-starter-project/README.md": {
+    "mtime": 1795962080.7008986,
+    "seen": 1795962089.7029045,
+    "ast_hash": "b191d6017435d4844979cef63ddae0fe",
+    "semantic_hash": ""
+  },
+  "data/catalog/readmes/generative_ui_agents/mcp-apps-generative-ui-showcase/README.md": {
+    "mtime": 1795962080.7015092,
+    "seen": 1795962089.702907,
+    "ast_hash": "81058a23889334d600a0cdae02e5ccdd",
+    "semantic_hash": ""
+  },
+  "data/catalog/readmes/mcp_ai_agents/ai_travel_planner_mcp_agent_team/README.md": {
+    "mtime": 1795962080.7018864,
+    "seen": 1795962089.7029095,
+    "ast_hash": "58fe050a85477547863d691a58a0ef56",
+    "semantic_hash": ""
+  },
+  "data/catalog/readmes/mcp_ai_agents/browser_mcp_agent/README.md": {
+    "mtime": 1795962080.702243,
+    "seen": 1795962089.7029119,
+    "ast_hash": "bf0c3fd3b8182c910337e8a1ef3826e0",
+    "semantic_hash": ""
+  },
+  "data/catalog/readmes/mcp_ai_agents/dependency_upgrade_advisor/README.md": {
+    "mtime": 1795962080.7026417,
+    "seen": 1795962089.7029142,
+    "ast_hash": "9b5dcb4f34f89e5968abd0066a58c98c",
+    "semantic_hash": ""
+  },
+  "data/catalog/readmes/mcp_ai_agents/github_mcp_agent/README.md": {
+    "mtime": 1795962080.7029824,
+    "seen": 1795962089.7029166,
+    "ast_hash": "fc5593fddcdcf33b9dfdadb2e47b42ec",
+    "semantic_hash": ""
+  },
+  "data/catalog/readmes/mcp_ai_agents/multi_mcp_agent/README.md": {
+    "mtime": 1795962080.7105482,
+    "seen": 1795962089.702919,
+    "ast_hash": "abdab317c61778362f3170ee1df18962",
+    "semantic_hash": ""
+  },
+  "data/catalog/readmes/mcp_ai_agents/multi_mcp_agent_router/README.md": {
+    "mtime": 1795962081.2279701,
+    "seen": 1795962089.7029214,
+    "ast_hash": "afbd1a6a0166b77846816d4336beb428",
+    "semantic_hash": ""
+  },
+  "data/catalog/readmes/mcp_ai_agents/notion_mcp_agent/README.md": {
+    "mtime": 1795962081.22997,
+    "seen": 1795962089.7029238,
+    "ast_hash": "08eff4293bb8bf8203870a4406b843b2",
+    "semantic_hash": ""
+  },
+  "data/catalog/readmes/mcp_ai_agents/openai_remote_mcp_bridge/README.md": {
+    "mtime": 1795962081.2309914,
+    "seen": 1795962089.7029262,
+    "ast_hash": "5c5eb8cc291696166f2c48893e01ba72",
+    "semantic_hash": ""
+  },
+  "data/catalog/readmes/rag_tutorials/agentic_rag_embedding_gemma/README.md": {
+    "mtime": 1795962081.2315946,
+    "seen": 1795962089.7029288,
+    "ast_hash": "e89f442c94916327e76a86e9ffde0e34",
+    "semantic_hash": ""
+  },
+  "data/catalog/readmes/rag_tutorials/agentic_rag_gpt5/README.md": {
+    "mtime": 1795962081.2321165,
+    "seen": 1795962089.7029312,
+    "ast_hash": "2b16f63ef6ac7e286088cfb596f85439",
+    "semantic_hash": ""
+  },
+  "data/catalog/readmes/rag_tutorials/agentic_rag_math_agent/README.md": {
+    "mtime": 1795962081.232658,
+    "seen": 1795962089.7029338,
+    "ast_hash": "7b224294ec49a4806e18002a93dd3330",
+    "semantic_hash": ""
+  },
+  "data/catalog/readmes/rag_tutorials/agentic_rag_with_reasoning/README.md": {
+    "mtime": 1795962081.2331975,
+    "seen": 1795962089.7029362,
+    "ast_hash": "bc20e8a08335d38193f1a19d7bf8a1b4",
+    "semantic_hash": ""
+  },
+  "data/catalog/readmes/rag_tutorials/agentic_typed_rag_pydanticai/README.md": {
+    "mtime": 1795962081.2337809,
+    "seen": 1795962089.702938,
+    "ast_hash": "540f1962fa50b75cf5ebd4b2e3a98950",
+    "semantic_hash": ""
+  },
+  "data/catalog/readmes/rag_tutorials/ai_blog_search/README.md": {
+    "mtime": 1795962081.2339697,
+    "seen": 1795962089.702941,
+    "ast_hash": "71ebca3f8f2cacfee737c81070b47f8d",
+    "semantic_hash": ""
+  },
+  "data/catalog/readmes/rag_tutorials/autonomous_rag/README.md": {
+    "mtime": 1795962081.2347653,
+    "seen": 1795962089.7029433,
+    "ast_hash": "0fddf550fd1e3a66c4b3acca57d337fc",
+    "semantic_hash": ""
+  },
+  "data/catalog/readmes/rag_tutorials/contextualai_rag_agent/README.md": {
+    "mtime": 1795962081.2352393,
+    "seen": 1795962089.7029457,
+    "ast_hash": "ce89cbbab4a7fd73ed8601c86d944633",
+    "semantic_hash": ""
+  },
+  "data/catalog/readmes/rag_tutorials/corrective_rag/README.md": {
+    "mtime": 1795962081.2357569,
+    "seen": 1795962089.702948,
+    "ast_hash": "7b8c0470a976bedae703e4d508fcbdd9",
+    "semantic_hash": ""
+  },
+  "data/catalog/readmes/rag_tutorials/deepseek_local_rag_agent/README.md": {
+    "mtime": 1795962081.5981202,
+    "seen": 1795962089.7029505,
+    "ast_hash": "afa59bd825fecac404519dac677317e2",
+    "semantic_hash": ""
+  },
+  "data/catalog/readmes/rag_tutorials/gemini_agentic_rag/README.md": {
+    "mtime": 1795962081.599635,
+    "seen": 1795962089.7029526,
+    "ast_hash": "f4ab7d84899aad62b5ad03d9fc6714c9",
+    "semantic_hash": ""
+  },
+  "data/catalog/readmes/rag_tutorials/hybrid_search_rag/README.md": {
+    "mtime": 1795962081.6001372,
+    "seen": 1795962089.7029552,
+    "ast_hash": "86d777253c2d2652e9c418dac3d226f3",
+    "semantic_hash": ""
+  },
+  "data/catalog/readmes/rag_tutorials/knowledge_graph_rag_citations/README.md": {
+    "mtime": 1795962081.6006315,
+    "seen": 1795962089.7029576,
+    "ast_hash": "1175582b6978faa7c40a5f330d84f1d1",
+    "semantic_hash": ""
+  },
+  "data/catalog/readmes/rag_tutorials/llama3.1_local_rag/README.md": {
+    "mtime": 1795962081.6010082,
+    "seen": 1795962089.7029598,
+    "ast_hash": "e53fbc52bb36e3b8806e5b3c0335df84",
+    "semantic_hash": ""
+  },
+  "data/catalog/readmes/rag_tutorials/local_hybrid_search_rag/README.md": {
+    "mtime": 1795962081.6014364,
+    "seen": 1795962089.7029622,
+    "ast_hash": "2eb37a6e7d35b6d171f21f6a32f78b7e",
+    "semantic_hash": ""
+  },
+  "data/catalog/readmes/rag_tutorials/local_rag_agent/README.md": {
+    "mtime": 1795962081.6019425,
+    "seen": 1795962089.7029648,
+    "ast_hash": "f2d16c0a6077dfd1931b0d934dfbda74",
+    "semantic_hash": ""
+  },
+  "data/catalog/readmes/rag_tutorials/multimodal_agentic_rag/README.md": {
+    "mtime": 1795962081.6024013,
+    "seen": 1795962089.702967,
+    "ast_hash": "9beace3ebac1e631295d6e62731ac1f0",
+    "semantic_hash": ""
+  },
+  "data/catalog/readmes/rag_tutorials/qwen_local_rag/README.md": {
+    "mtime": 1795962081.6027865,
+    "seen": 1795962089.7029696,
+    "ast_hash": "278c15f57a46d4d28a300f0a913eb5ff",
+    "semantic_hash": ""
+  },
+  "data/catalog/readmes/rag_tutorials/rag-as-a-service/README.md": {
+    "mtime": 1795962081.6032298,
+    "seen": 1795962089.702972,
+    "ast_hash": "0e6e2d0f79c3589fc9a01dc050ec5fe5",
+    "semantic_hash": ""
+  },
+  "data/catalog/readmes/rag_tutorials/rag_agent_cohere/README.md": {
+    "mtime": 1795962081.6036646,
+    "seen": 1795962089.7029746,
+    "ast_hash": "de667214e982299208609b5f7df03560",
+    "semantic_hash": ""
+  },
+  "data/catalog/readmes/rag_tutorials/rag_chain/README.md": {
+    "mtime": 1795962081.603987,
+    "seen": 1795962089.7029767,
+    "ast_hash": "4e67b98b19976e0795d8d5c49356e072",
+    "semantic_hash": ""
+  },
+  "data/catalog/readmes/rag_tutorials/rag_database_routing/README.md": {
+    "mtime": 1795962082.1528943,
+    "seen": 1795962089.702979,
+    "ast_hash": "065f52fae2b07cb3767a0a9cf28c3bdf",
+    "semantic_hash": ""
+  },
+  "data/catalog/readmes/rag_tutorials/rag_failure_diagnostics_clinic/README.md": {
+    "mtime": 1795962082.1538942,
+    "seen": 1795962089.7029815,
+    "ast_hash": "541c741e296f5223faf4c744402ab4cc",
+    "semantic_hash": ""
+  },
+  "data/catalog/readmes/rag_tutorials/vision_rag/README.md": {
+    "mtime": 1795962082.1550086,
+    "seen": 1795962089.702984,
+    "ast_hash": "b8cd8cc87a902c517f44fa010ff987bb",
+    "semantic_hash": ""
+  },
+  "data/catalog/readmes/starter_ai_agents/ai_blog_to_podcast_agent/README.md": {
+    "mtime": 1795962082.1555927,
+    "seen": 1795962089.7029862,
+    "ast_hash": "ab329ceb67e6f4be83154b531c3f559c",
+    "semantic_hash": ""
+  },
+  "data/catalog/readmes/starter_ai_agents/ai_breakup_recovery_agent/README.md": {
+    "mtime": 1795962082.1560755,
+    "seen": 1795962089.7029886,
+    "ast_hash": "d1b80fc90e00b782fce34d463b2dfc26",
+    "semantic_hash": ""
+  },
+  "data/catalog/readmes/starter_ai_agents/ai_data_analysis_agent/README.md": {
+    "mtime": 1795962082.1565654,
+    "seen": 1795962089.7029912,
+    "ast_hash": "78b6a351c1c207d698e7da0bfec4b7c8",
+    "semantic_hash": ""
+  },
+  "data/catalog/readmes/starter_ai_agents/ai_data_visualisation_agent/README.md": {
+    "mtime": 1795962082.1570418,
+    "seen": 1795962089.7029936,
+    "ast_hash": "199593a36bcb8a1def592c2c7fbf242c",
+    "semantic_hash": ""
+  },
+  "data/catalog/readmes/starter_ai_agents/ai_life_insurance_advisor_agent/README.md": {
+    "mtime": 1795962082.1575513,
+    "seen": 1795962089.7029963,
+    "ast_hash": "757b835e60d4f728738899ca81f2ba2f",
+    "semantic_hash": ""
+  },
+  "data/catalog/readmes/starter_ai_agents/ai_medical_imaging_agent/README.md": {
+    "mtime": 1795962082.1579554,
+    "seen": 1795962089.7029986,
+    "ast_hash": "bdd86ea4368a197d21e2d001df0d01c1",
+    "semantic_hash": ""
+  },
+  "data/catalog/readmes/starter_ai_agents/ai_meme_generator_agent_browseruse/README.md": {
+    "mtime": 1795962082.1583948,
+    "seen": 1795962089.703001,
+    "ast_hash": "57918d5d7d09d55ea78e09555907b551",
+    "semantic_hash": ""
+  },
+  "data/catalog/readmes/starter_ai_agents/ai_music_generator_agent/README.md": {
+    "mtime": 1795962082.158836,
+    "seen": 1795962089.7030034,
+    "ast_hash": "18006fe0c99a99dbc6c3f8f5c3d8d47b",
+    "semantic_hash": ""
+  },
+  "data/catalog/readmes/starter_ai_agents/ai_reasoning_agent/README.md": {
+    "mtime": 1795962082.1592278,
+    "seen": 1795962089.703006,
+    "ast_hash": "413e1eacb23e175fee8279d4dfadd79b",
+    "semantic_hash": ""
+  },
+  "data/catalog/readmes/starter_ai_agents/ai_startup_trend_analysis_agent/README.md": {
+    "mtime": 1795962082.5960383,
+    "seen": 1795962089.7030082,
+    "ast_hash": "30b5ace51e682e41f924075e8d046274",
+    "semantic_hash": ""
+  },
+  "data/catalog/readmes/starter_ai_agents/ai_travel_agent/README.MD": {
+    "mtime": 1795962082.5980394,
+    "seen": 1795962089.7030106,
+    "ast_hash": "23afdba8c3ddec4ee2e25f204f7ae66d",
+    "semantic_hash": ""
+  },
+  "data/catalog/readmes/starter_ai_agents/ai_x402_paying_agent/README.md": {
+    "mtime": 1795962082.5988345,
+    "seen": 1795962089.703013,
+    "ast_hash": "9c0b093c63195165154a5dcf627ac6cb",
+    "semantic_hash": ""
+  },
+  "data/catalog/readmes/starter_ai_agents/multimodal_ai_agent/README.md": {
+    "mtime": 1795962082.5988579,
+    "seen": 1795962089.703015,
+    "ast_hash": "1c76d03b8fdc8228184f33aae26d53fa",
+    "semantic_hash": ""
+  },
+  "data/catalog/readmes/starter_ai_agents/openai_research_agent/README.md": {
+    "mtime": 1795962082.599921,
+    "seen": 1795962089.7030175,
+    "ast_hash": "185bf2809a15a00d1eed1dd9648d9ba0",
+    "semantic_hash": ""
+  },
+  "data/catalog/readmes/starter_ai_agents/web_scraping_ai_agent/README.md": {
+    "mtime": 1795962082.6004903,
+    "seen": 1795962089.70302,
+    "ast_hash": "c01fa98e2f78d57cb8daef4ad74f9deb",
+    "semantic_hash": ""
+  },
+  "data/catalog/readmes/starter_ai_agents/xai_finance_agent/README.md": {
+    "mtime": 1795962082.6009798,
+    "seen": 1795962089.7030222,
+    "ast_hash": "72e972b9d2c8215aa4a014cf4e148220",
+    "semantic_hash": ""
+  },
+  "data/catalog/readmes/voice_ai_agents/ai_audio_tour_agent/README.md": {
+    "mtime": 1795962082.6015224,
+    "seen": 1795962089.7030249,
+    "ast_hash": "3f9d9e406307010655670c2ba372a6be",
+    "semantic_hash": ""
+  },
+  "data/catalog/readmes/voice_ai_agents/customer_support_voice_agent/README.md": {
+    "mtime": 1795962082.6020029,
+    "seen": 1795962089.7030272,
+    "ast_hash": "adc73c6312ea26b8e0ce119a56cecb4d",
+    "semantic_hash": ""
+  },
+  "data/catalog/readmes/voice_ai_agents/insurance_claim_live_agent_team/README.md": {
+    "mtime": 1795962082.602505,
+    "seen": 1795962089.7030294,
+    "ast_hash": "a9bf16d579c4db8a601e209cd0d4866e",
+    "semantic_hash": ""
+  },
+  "data/catalog/readmes/voice_ai_agents/voice_rag_openaisdk/README.md": {
+    "mtime": 1795962082.6030922,
+    "seen": 1795962089.703032,
+    "ast_hash": "0d3280e7fa719eea06bf55208466b5e6",
+    "semantic_hash": ""
+  },
+  "docker-compose.yml": {
+    "mtime": 1795961126.3335183,
+    "seen": 1795962089.7030344,
+    "ast_hash": "1019bf0624f31f59cc6bbae42cdf3354",
+    "semantic_hash": ""
+  },
+  "frontend/templates/index.html": {
+    "mtime": 1795961506.7214963,
+    "seen": 1795962089.703037,
+    "ast_hash": "ce41bfc358cf5acc277203cb39748e42",
+    "semantic_hash": ""
+  },
+  "requirements-dev.txt": {
+    "mtime": 1795961809.9870636,
+    "seen": 1795962089.7030392,
+    "ast_hash": "31298f306fa4ee4aed18228727a7c999",
+    "semantic_hash": ""
+  },
+  "requirements.txt": {
+    "mtime": 1795961245.784329,
+    "seen": 1795962089.7030416,
+    "ast_hash": "27014f1aae4a8b72114892f7bbb2cb8e",
+    "semantic_hash": ""
+  },
+  "frontend/static/images/favicon.svg": {
+    "mtime": 1795961507.1273484,
+    "seen": 1795962089.7030444,
+    "ast_hash": "762eb63caf964b170fa4f7955fd7aabb",
+    "semantic_hash": ""
+  },
+  "scripts/check_docker.py": {
+    "mtime": 1795962233.804627,
+    "seen": 1795962378.0417764,
+    "ast_hash": "f0cbecd298e95e61ba044583371e3e36",
+    "semantic_hash": ""
+  },
+  "VALIDATION.md": {
+    "mtime": 1795962367.008257,
+    "seen": 1795962378.041844,
+    "ast_hash": "4d45beb7a0c77b779233c1e6e6bf8983",
+    "semantic_hash": ""
+  },
+  "output/pdf/egudie.pdf": {
+    "mtime": 1795962306.7131195,
+    "seen": 1795962378.0608344,
+    "ast_hash": "79f21cb4340c00b1d87150d200a692b4",
+    "semantic_hash": ""
+  }
+}

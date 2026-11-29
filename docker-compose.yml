@@ -1,0 +1,20 @@
+services:
+  atlas:
+    build: .
+    ports:
+      - "${PORT:-8000}:${PORT:-8000}"
+    environment:
+      PORT: ${PORT:-8000}
+      JWT_SECRET: ${JWT_SECRET:?Set JWT_SECRET in .env}
+      COOKIE_SECURE: ${COOKIE_SECURE:-false}
+      DATABASE_URL: sqlite:////var/data/atlas.db
+    volumes:
+      - atlas_data:/var/data
+    restart: unless-stopped
+    healthcheck:
+      test: ["CMD", "python", "-c", "import os,urllib.request; urllib.request.urlopen('http://127.0.0.1:'+os.getenv('PORT','8000')+'/api/health')"]
+      interval: 30s
+      timeout: 5s
+      retries: 3
+volumes:
+  atlas_data:

@@ -1,0 +1,13 @@
+.venv
+.env
+.git
+.agents
+.codex
+.aws
+__pycache__
+.pytest_cache
+tmp
+data/*.db*
+output
+tests
+graphify-out

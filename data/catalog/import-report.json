@@ -1,0 +1,48 @@
+{
+  "source_repository": "shubhamsaboo/awesome-llm-apps",
+  "source_sha": "e1b69da564c5721a1baffade073ebad43c7a2403",
+  "fetched_at": "2026-11-29T14:21:23.756983+00:00",
+  "tree_truncated": false,
+  "tree_files": 1995,
+  "readmes_found": 225,
+  "readmes_downloaded": 225,
+  "projects": 216,
+  "missing_readme_projects": [
+    "advanced_ai_agents/multi_agent_apps/agent_teams/ai_legal_agent_team/local_ai_legal_agent_team",
+    "advanced_llm_apps/cursor_ai_experiments/ai_web_scrapper.py",
+    "advanced_llm_apps/cursor_ai_experiments/chatgpt_clone_llama3.py",
+    "advanced_llm_apps/cursor_ai_experiments/multi_agent_researcher.py",
+    "advanced_llm_apps/llm_apps_with_memory_tutorials/llama3_stateful_chat",
+    "starter_ai_agents/mixture_of_agents"
+  ],
+  "download_failures": [],
+  "external_projects_not_imported": [
+    {
+      "name": "\ud83c\udf10 Openwork - Open Browser Automation Agent",
+      "url": "https://github.com/accomplish-ai/coworker",
+      "reason": "External repository; not part of this source tree."
+    },
+    {
+      "name": "\ud83c\udf99\ufe0f OpenSource Voice Dictation Agent (Wispr Flow clone)",
+      "url": "https://github.com/akshayaggarwal99/jarvis-ai-assistant",
+      "reason": "External repository; not part of this source tree."
+    }
+  ],
+  "supporting_documentation": [
+    "advanced_ai_agents/multi_agent_apps/agent_teams/ai_travel_planner_agent_team/backend/agents/README.md",
+    "advanced_ai_agents/multi_agent_apps/agent_teams/ai_travel_planner_agent_team/client/README.md",
+    "advanced_ai_agents/multi_agent_apps/ai_news_and_podcast_agents/web/readme.md",
+    "advanced_llm_apps/llm_optimization_tools/README.md",
+    "advanced_llm_apps/multimodal_video_moment_finder/frontend/README.md",
+    "agent_skills/README.md",
+    "agent_skills/evals/README.md",
+    "generative_ui_agents/README.md",
+    "generative_ui_agents/ai-mcp-app-builder/apps/mcp-use-server/.agent/README.md",
+    "generative_ui_agents/ai-mcp-app-builder/apps/mcp-use-server/.agent/skills/chatgpt-app-builder/evals/README.md",
+    "generative_ui_agents/ai-mcp-app-builder/apps/mcp-use-server/.agent/skills/mcp-builder/evals/README.md",
+    "generative_ui_agents/ai-mcp-app-builder/apps/mcp-use-server/README.md",
+    "generative_ui_agents/ai-mcp-app-builder/apps/threejs-server/README.md",
+    "generative_ui_agents/ai-mcp-app-builder/apps/web/README.md"
+  ],
+  "method": "All project README directories plus source-bearing directories without a README ancestor. Internal app/client/frontend/backend/eval READMEs retained as supporting documentation. Course subprojects are included. No upstream code was executed."
+}

@@ -1,0 +1,65 @@
+# AI App Atlas
+
+Discover AI projects. Understand them. Find your next SaaS idea.
+
+A responsive directory of the projects in [Awesome LLM Apps](https://github.com/shubhamsaboo/awesome-llm-apps), built with FastAPI, SQLite, SQLAlchemy, HTML, CSS, and vanilla JavaScript. The UI follows the supplied AI App Atlas mockup and [Byte-Sized Algorithms](https://byte-sized-algorithms.vercel.app/).
+
+## Run locally
+
+```bash
+cp -n .env.example .env
+# Set JWT_SECRET in .env to a random value of at least 32 characters.
+docker compose up --build
+```
+
+Open http://localhost:8000. SQLite persists in the `atlas_data` Docker volume. Public browsing does not need an account. Accounts enable saved apps, progress, and synchronized theme preferences. This workspace includes a generated, ignored `.env` for local use; preserve it when restarting so existing sessions remain valid.
+
+Without Docker (Python 3.12+):
+
+```bash
+python3 -m venv .venv
+.venv/bin/pip install -r requirements.txt
+export JWT_SECRET="$(python3 -c 'import secrets; print(secrets.token_urlsafe(48))')"
+.venv/bin/uvicorn backend.main:app --host 0.0.0.0 --port 8000
+```
+
+## Catalog provenance
+
+`data/catalog/catalog.json` is a checked-in snapshot generated from upstream README files and the complete GitHub tree. Each record includes a commit-pinned source, exact source setup blocks, relevant files, and source documentation. Difficulty and SaaS ideas are explicitly editorial; extracted technologies are keyword-based evidence and do not guarantee a working integration. Missing information is shown as unavailable instead of invented. The import report records coverage, skipped documentation, missing README files, and download failures.
+
+Refresh the public upstream snapshot (network required):
+
+```bash
+.venv/bin/python scripts/import_catalog.py
+```
+
+Restart the application after refreshing. Removed entries are archived from discovery while their saved history and detail URLs are retained. Upstream files are treated as untrusted reference data: the importer never executes their code, commands, or embedded instructions. Source text is displayed as escaped text, not HTML.
+
+## Project files
+
+- `backend/`: database models, authentication, validated API routes, and server.
+- `frontend/`: reusable HTML shell, responsive CSS, JavaScript, and local Lucide icons.
+- `data/catalog/`: catalog, original README snapshots, and coverage report.
+- `scripts/`: catalog importer and PDF guide generator.
+- `tests/`: API integration, persistence, and browser interaction checks.
+- `output/pdf/egudie.pdf`: UI/UX and usage guide.
+
+## Pages and API
+
+Pages: `/`, `/explore`, `/apps/{slug}`, `/learning-paths`, `/compare`, `/saved`, `/login`, `/register`, `/dashboard`. Detail pages share one template backed by SQLite. Browser back/forward navigation is supported.
+
+API docs: `/docs`. Public endpoints: `/api/apps`, `/api/apps/{slug}`, `/api/categories`, `/api/search`. Account endpoints: `/api/auth/register`, `/api/auth/login`, `/api/auth/logout`, `/api/auth/me`, `/api/saved`, `/api/saved/{app_id}`, `/api/progress`, `/api/progress/{app_id}`, `/api/preferences`. Authentication uses an expiring JWT in an HttpOnly, SameSite cookie; passwords use Argon2. Logout revokes existing tokens by increasing the user's token version. Set `COOKIE_SECURE=true` behind production HTTPS.
+
+## Render
+
+Create a Docker web service from this repository. Set `JWT_SECRET`, `COOKIE_SECURE=true`, and `DATABASE_URL=sqlite:////var/data/atlas.db`. Attach a persistent disk at `/var/data`; free ephemeral containers do not preserve SQLite. Render supplies `PORT`, which the Docker entrypoint respects (default 8000). The health endpoint is `/api/health`. Do not commit `.env` or the database.
+
+## Validation
+
+```bash
+.venv/bin/pip install -r requirements-dev.txt
+.venv/bin/python -m pytest -q
+.venv/bin/python scripts/check_browser.py
+```
+
+Browser checks require a running server at http://127.0.0.1:8000 and Chromium installed using `.venv/bin/playwright install chromium`. See `VALIDATION.md` for actual results and environment limitations.
