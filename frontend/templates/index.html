@@ -9,6 +9,7 @@
   <link rel="icon" type="image/svg+xml" href="/static/images/favicon.svg">
   <link rel="stylesheet" href="/static/css/styles.css">
   <link rel="stylesheet" href="/static/css/opportunities.css">
+  <link rel="stylesheet" href="/static/css/build-plans.css">
   <script src="/static/js/theme.js"></script>
   <script defer src="/static/js/lucide.min.js"></script>
   <script defer src="/static/js/app.js"></script>
@@ -35,7 +36,7 @@
       <div class="sidebar-heading"><h2>Explore library</h2><span id="library-count">Loading projects…</span></div>
       <nav id="category-nav" aria-label="Project categories"><div class="skeleton nav-skeleton"></div></nav>
       <div class="workspace-nav"><span class="eyebrow">YOUR WORKSPACE</span><a href="/saved" data-nav><i data-lucide="bookmark"></i>Saved apps<span id="saved-count"></span></a><button id="recent-button"><i data-lucide="history"></i>Recently viewed</button><a href="/dashboard" data-nav><i data-lucide="layout-dashboard"></i>My dashboard</a></div>
-      <nav class="workspace-nav opportunity-links" aria-label="Business ideas"><a href="/saas-builder" data-nav><i data-lucide="lightbulb"></i>My opportunities</a><button data-contact="general"><i data-lucide="message-square"></i>Contact Developer</button><a href="/admin/leads" data-nav id="admin-nav" hidden><i data-lucide="inbox"></i>Developer enquiries</a><a href="/privacy" data-nav><i data-lucide="shield-check"></i>Privacy & enquiry data</a></nav>
+      <nav class="workspace-nav opportunity-links" aria-label="Business ideas"><a href="/saas-builder" data-nav><i data-lucide="lightbulb"></i>My opportunities</a><a href="/build-plans" data-nav><i data-lucide="route"></i>My build plans</a><button data-contact="general"><i data-lucide="message-square"></i>Contact Developer</button><a href="/admin/leads" data-nav id="admin-nav" hidden><i data-lucide="inbox"></i>Developer enquiries</a><a href="/privacy" data-nav><i data-lucide="shield-check"></i>Privacy & enquiry data</a></nav>
       <div class="sidebar-footer"><div class="open-source-icon"><i data-lucide="github"></i></div><strong>Open source. Open possibilities.</strong><p>Small projects.<br>Big starting points.</p><a href="https://github.com/shubhamsaboo/awesome-llm-apps" target="_blank" rel="noopener noreferrer">Explore the source <i data-lucide="external-link"></i></a></div>
       <span class="sidebar-credit">Made for curious builders.</span>
     </aside>
@@ -52,6 +53,8 @@
   <dialog id="recent-dialog"><div class="dialog-heading"><h2>Recently viewed</h2><button id="close-recent" class="icon-button" aria-label="Close recently viewed"><i data-lucide="x"></i></button></div><div id="recent-list"></div></dialog>
   <dialog id="enquiry-dialog" aria-labelledby="enquiry-title"></dialog>
   <dialog id="lead-dialog" aria-labelledby="lead-title"></dialog>
+  <dialog id="roadmap-dialog" aria-labelledby="roadmap-editor-title"></dialog>
   <script defer src="/static/js/opportunities.js"></script>
+  <script defer src="/static/js/build-plans.js"></script>
 </body>
 </html>

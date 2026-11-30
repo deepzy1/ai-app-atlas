@@ -16,6 +16,7 @@ from .catalog import seed_catalog, serialize
 from .database import Base, ROOT, engine, get_db
 from .models import Administrator, Application, Category, SavedApp, User, UserPreference, UserProgress
 from .leads import router as leads_router, require_admin
+from .build_plans import router as build_plans_router
 from .schemas import Login, Preferences, Progress, Register
 
 @asynccontextmanager
@@ -26,6 +27,7 @@ async def lifespan(_):
 
 app = FastAPI(title='AI App Atlas', lifespan=lifespan)
 app.include_router(leads_router)
+app.include_router(build_plans_router)
 app.mount('/static', StaticFiles(directory=ROOT / 'frontend/static'), name='static')
 attempts = defaultdict(deque)
 
@@ -200,6 +202,7 @@ def preferences(data: Preferences, user: User = Depends(current_user), db: Sessi
 @app.get('/dashboard')
 @app.get('/saas-builder')
 @app.get('/privacy')
+@app.get('/build-plans')
 def shell():
     return FileResponse(ROOT / 'frontend/templates/index.html')
 
@@ -211,4 +214,8 @@ def app_shell(slug: str, db: Session = Depends(get_db)):
 
 @app.get('/admin/leads', dependencies=[Depends(require_admin)])
 def admin_leads_shell():
+    return shell()
+
+@app.get('/build-plans/{plan_id}')
+def build_plan_shell(plan_id: int):
     return shell()

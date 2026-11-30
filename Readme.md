@@ -35,6 +35,20 @@ docker compose exec -T atlas python -m backend.admin --email you@example.com
 
 Public registration never grants administrator permissions. SMTP notifications are optional and disabled by default; configure the variables in `.env.example`. The privacy page supports enquiry deletion with the private code shown after submission. See [Phase 2.1 delivery and setup](PHASE2_1.md) for security, API behavior, files changed, verification and limitations.
 
+## Phase 2.2 — SaaS Build Plan Generator
+
+Use `/saas-builder` to analyze an idea, select recommended foundations and generate a private roadmap. Sign in to save plans with eight development milestones, project-specific tasks, editable priorities/effort/status, progress and account-owned history at `/build-plans`. Existing guest outlines and developer enquiries remain available. No external provider key or new dependencies are required. Effort estimates are editable planning guidance.
+
+Startup safely creates `saas_build_plans` and `build_plan_tasks` without changing existing tables. Restart the application with this source (or rebuild the existing Docker service) to activate it. See [Phase 2.2 delivery](PHASE2_2.md) for the complete file manifest, schema, endpoint contracts, acceptance evidence and limitations.
+
+```bash
+.venv/bin/python -m pytest -q
+.venv/bin/python scripts/check_phase22_browser.py
+.venv/bin/python scripts/check_phase21_browser.py
+```
+
+Both phase-specific browser scripts start temporary local servers and databases; Chromium must already be installed.
+
 ## Catalog provenance
 
 `data/catalog/catalog.json` is a checked-in snapshot generated from upstream README files and the complete GitHub tree. Each record includes a commit-pinned source, exact source setup blocks, relevant files, and source documentation. Difficulty and SaaS ideas are explicitly editorial; extracted technologies are keyword-based evidence and do not guarantee a working integration. Missing information is shown as unavailable instead of invented. The import report records coverage, skipped documentation, missing README files, and download failures.
@@ -58,7 +72,7 @@ Restart the application after refreshing. Removed entries are archived from disc
 
 ## Pages and API
 
-Pages: `/`, `/explore`, `/apps/{slug}`, `/learning-paths`, `/compare`, `/saved`, `/login`, `/register`, `/dashboard`, `/saas-builder`, `/privacy`, and protected `/admin/leads`. Detail pages share one template backed by SQLite. Browser back/forward navigation is supported.
+Pages: `/`, `/explore`, `/apps/{slug}`, `/learning-paths`, `/compare`, `/saved`, `/login`, `/register`, `/dashboard`, `/saas-builder`, `/build-plans`, `/build-plans/{plan_id}`, `/privacy`, and protected `/admin/leads`. Detail pages share one template backed by SQLite. Browser back/forward navigation is supported.
 
 API docs: `/docs`. Public endpoints: `/api/apps`, `/api/apps/{slug}`, `/api/categories`, `/api/search`. Account endpoints: `/api/auth/register`, `/api/auth/login`, `/api/auth/logout`, `/api/auth/me`, `/api/saved`, `/api/saved/{app_id}`, `/api/progress`, `/api/progress/{app_id}`, `/api/preferences`. Authentication uses an expiring JWT in an HttpOnly, SameSite cookie; passwords use Argon2. Logout revokes existing tokens by increasing the user's token version. Set `COOKIE_SECURE=true` behind production HTTPS.
 

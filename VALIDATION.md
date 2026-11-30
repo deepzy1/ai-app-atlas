@@ -21,3 +21,14 @@ The tests verify the directory application, not the runtime behavior of the upst
 - Real SMTP delivery remains unconfigured/unverified. Notifications are optional, and failure cannot roll back the saved enquiry. In-memory rate limits target the existing single-worker setup. Matching is lexical and source-grounded; upstream applications are not tested or certified by this work. Hosted Render deployment was not performed.
 
 See `PHASE2_1.md` for the full file manifest, setup and known limitations.
+
+
+## Phase 2.2 — SaaS build plans (November 30, 2026)
+
+- Full API/regression suite: **56 passed**, including the original 25 cases and 31 Phase 2.2 cases. Verifies catalog-grounded multi-project generation, bounded input/output contracts, persistence, task/overview/milestone editing, every task status, progress through 100%, optimistic revision conflicts, authentication, ownership, task-parent isolation, history pagination, retained snapshots after opportunity expiry, legacy SQLite upgrade preservation, CSRF and generation rate limits.
+- `scripts/check_phase22_browser.py`: **passed**, including idea → selected foundations → registration continuation → generation → editing/status updates → history/resume → 100% completion. Two tabs verify stale-edit rejection. A real local API server restart preserves plans, tasks and authentication. All 12 themes and widths 1536, 1024, 768, 390 and 320px pass with no page errors or page-wide overflow. Roadmap and mobile editor screenshots were visually reviewed. Evidence: `tmp/phase22/`.
+- `scripts/check_phase21_browser.py`: **passed** again; existing discovery, matching, guest roadmap/download, enquiry/admin/privacy, saved apps, comparison, progress, search/filter/list and responsive/theme flows remain operational.
+- JavaScript syntax checks and `git diff --check` pass. No dependencies added. Tests use disposable SQLite databases and temporary local servers; real application data is untouched.
+- TestClient startup stalls inside this sandbox; successful API/browser checks used approved execution outside it. The pre-existing Starlette/httpx deprecation warning remains. Running Docker and hosted deployments were not updated in this phase.
+
+All Phase 2.2 acceptance criteria pass. See `PHASE2_2.md` for endpoints, database details, the file manifest and remaining limitations.

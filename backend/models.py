@@ -1,6 +1,6 @@
 from datetime import datetime, timezone
 from decimal import Decimal
-from sqlalchemy import JSON, Boolean, DateTime, ForeignKey, Integer, Numeric, String, Text, UniqueConstraint
+from sqlalchemy import JSON, Boolean, CheckConstraint, DateTime, Float, ForeignKey, Integer, Numeric, String, Text, UniqueConstraint
 from sqlalchemy.orm import Mapped, mapped_column, relationship
 from .database import Base
 
@@ -92,3 +92,40 @@ class DeveloperLead(Base):
     updated_at: Mapped[datetime] = mapped_column(DateTime(timezone=True), default=utcnow, onupdate=utcnow)
     application: Mapped[Application | None] = relationship()
     opportunity: Mapped[Opportunity | None] = relationship()
+
+class SaaSBuildPlan(Base):
+    __tablename__ = 'saas_build_plans'
+    id: Mapped[int] = mapped_column(primary_key=True)
+    user_id: Mapped[int] = mapped_column(ForeignKey('users.id', ondelete='CASCADE'), index=True)
+    opportunity_id: Mapped[int | None] = mapped_column(ForeignKey('opportunities.id', ondelete='SET NULL'), index=True)
+    title: Mapped[str] = mapped_column(String(180))
+    summary: Mapped[str] = mapped_column(Text)
+    business_idea: Mapped[str] = mapped_column(Text)
+    preferences: Mapped[dict] = mapped_column(JSON)
+    selected_projects: Mapped[list] = mapped_column(JSON)
+    roadmap: Mapped[dict] = mapped_column(JSON)
+    revision: Mapped[int] = mapped_column(Integer, default=1)
+    created_at: Mapped[datetime] = mapped_column(DateTime(timezone=True), default=utcnow, index=True)
+    updated_at: Mapped[datetime] = mapped_column(DateTime(timezone=True), default=utcnow, onupdate=utcnow, index=True)
+    tasks: Mapped[list['BuildPlanTask']] = relationship(cascade='all, delete-orphan', passive_deletes=True,
+                                                       order_by='BuildPlanTask.id')
+
+class BuildPlanTask(Base):
+    __tablename__ = 'build_plan_tasks'
+    __table_args__ = (
+        UniqueConstraint('plan_id', 'milestone_key', 'position'),
+        CheckConstraint("status IN ('todo','in_progress','blocked','done')"),
+        CheckConstraint("priority IN ('low','medium','high','critical')"),
+        CheckConstraint('estimated_hours >= 0.5 AND estimated_hours <= 160'),
+    )
+    id: Mapped[int] = mapped_column(primary_key=True)
+    plan_id: Mapped[int] = mapped_column(ForeignKey('saas_build_plans.id', ondelete='CASCADE'), index=True)
+    milestone_key: Mapped[str] = mapped_column(String(30))
+    position: Mapped[int] = mapped_column(Integer)
+    title: Mapped[str] = mapped_column(String(240))
+    description: Mapped[str] = mapped_column(Text)
+    priority: Mapped[str] = mapped_column(String(20))
+    estimated_hours: Mapped[float] = mapped_column(Float)
+    status: Mapped[str] = mapped_column(String(20), default='todo')
+    application_id: Mapped[int | None] = mapped_column(ForeignKey('applications.id', ondelete='SET NULL'))
+    updated_at: Mapped[datetime] = mapped_column(DateTime(timezone=True), default=utcnow, onupdate=utcnow)
