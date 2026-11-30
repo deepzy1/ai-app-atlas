@@ -39,7 +39,7 @@ Public registration never grants administrator permissions. SMTP notifications a
 
 Use `/saas-builder` to analyze an idea, select recommended foundations and generate a private roadmap. Sign in to save plans with eight development milestones, project-specific tasks, editable priorities/effort/status, progress and account-owned history at `/build-plans`. Existing guest outlines and developer enquiries remain available. No external provider key or new dependencies are required. Effort estimates are editable planning guidance.
 
-Startup safely creates `saas_build_plans` and `build_plan_tasks` without changing existing tables. Restart the application with this source (or rebuild the existing Docker service) to activate it. See [Phase 2.2 delivery](PHASE2_2.md) for the complete file manifest, schema, endpoint contracts, acceptance evidence and limitations.
+Phase 2.2 introduced the additive `saas_build_plans` and `build_plan_tasks` tables. Restart the application with this source (or rebuild the existing Docker service) to activate it. See [Phase 2.2 delivery](PHASE2_2.md) for the complete file manifest, schema, endpoint contracts, acceptance evidence and limitations.
 
 ```bash
 .venv/bin/python -m pytest -q
@@ -48,6 +48,21 @@ Startup safely creates `saas_build_plans` and `build_plan_tasks` without changin
 ```
 
 Both phase-specific browser scripts start temporary local servers and databases; Chromium must already be installed.
+
+## Phase 2.3 — developer enquiry and conversion workflow
+
+Open a saved build plan and choose **Discuss this build plan** to share its current roadmap and all selected foundations with the developer. Catalog, opportunity and guest enquiry entry points remain available. The contact dialog prefills available scope, features, budget and technology, accepts custom requirements and preserves unsubmitted edits when closed/reopened while the page stays open. Reload or sign-out clears those contact drafts; existing opportunity drafts and saved roadmaps keep their prior persistence.
+
+Administrators use `/admin/leads` to review qualification/missing details, manage the lifecycle and private notes, record quotation scope and draft/sent/accepted/declined states, schedule and complete follow-ups, inspect activity history, filter and export CSV. Analytics use actual records and keep currency totals separate. Email/WhatsApp compose links never count as messages sent; manual communication records are labelled developer reported.
+
+Restart the application or rebuild the existing Docker service while preserving its database volume and signing secret. Startup performs an idempotent, transactional SQLite upgrade; it retains existing enquiries, drafts, plans and legacy consent without inventing historical timestamps. New consent records include wording, version and acceptance time. The dashboard and all CRM APIs remain administrator-only. See [Phase 2.3 audit and acceptance report](PHASE2_3.md) for the complete file inventory, schema/API changes, metric definitions and remaining limits.
+
+```bash
+.venv/bin/python -m pytest -q
+.venv/bin/python scripts/check_phase23_browser.py
+```
+
+The complete API suite has 76 passing cases. Phase 2.1, 2.2 and 2.3 isolated browser suites also pass. Real SMTP delivery and hosted deployment remain outside local verification.
 
 ## Catalog provenance
 

@@ -17,11 +17,13 @@ from .database import Base, ROOT, engine, get_db
 from .models import Administrator, Application, Category, SavedApp, User, UserPreference, UserProgress
 from .leads import router as leads_router, require_admin
 from .build_plans import router as build_plans_router
+from .migrations import upgrade
 from .schemas import Login, Preferences, Progress, Register
 
 @asynccontextmanager
 async def lifespan(_):
     Base.metadata.create_all(engine)
+    upgrade(engine)
     seed_catalog()
     yield
 

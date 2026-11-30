@@ -82,16 +82,52 @@ class DeveloperLead(Base):
     budget_range: Mapped[str] = mapped_column(String(100), default='Not sure yet')
     expected_timeline: Mapped[str] = mapped_column(String(100), default='Exploring')
     additional_notes: Mapped[str] = mapped_column(Text, default='')
+    project_scope: Mapped[str] = mapped_column(Text, default='')
+    technology_preferences: Mapped[str] = mapped_column(String(500), default='')
+    build_plan_id: Mapped[int | None] = mapped_column(ForeignKey('saas_build_plans.id', ondelete='SET NULL'))
+    build_plan_snapshot: Mapped[dict] = mapped_column(JSON, default=dict)
+    selected_projects: Mapped[list] = mapped_column(JSON, default=list)
     consent: Mapped[bool] = mapped_column(Boolean)
+    consent_at: Mapped[datetime | None] = mapped_column(DateTime(timezone=True))
+    consent_version: Mapped[str] = mapped_column(String(40), default='phase21-legacy')
+    consent_text: Mapped[str] = mapped_column(Text, default='')
+    qualification_status: Mapped[str] = mapped_column(String(30), default='needs_review')
+    qualification_notes: Mapped[str] = mapped_column(Text, default='')
     status: Mapped[str] = mapped_column(String(30), default='new', index=True)
     quoted_amount: Mapped[Decimal | None] = mapped_column(Numeric(14, 2))
     quote_currency: Mapped[str] = mapped_column(String(3), default='INR')
+    quote_status: Mapped[str] = mapped_column(String(20), default='draft')
+    quote_description: Mapped[str] = mapped_column(Text, default='')
+    quote_sent_at: Mapped[datetime | None] = mapped_column(DateTime(timezone=True))
+    quote_was_sent: Mapped[bool] = mapped_column(Boolean, default=False)
+    revision: Mapped[int] = mapped_column(Integer, default=1)
     private_notes: Mapped[str] = mapped_column(Text, default='')
     deletion_token_hash: Mapped[str] = mapped_column(String(64), unique=True)
     created_at: Mapped[datetime] = mapped_column(DateTime(timezone=True), default=utcnow, index=True)
     updated_at: Mapped[datetime] = mapped_column(DateTime(timezone=True), default=utcnow, onupdate=utcnow)
     application: Mapped[Application | None] = relationship()
     opportunity: Mapped[Opportunity | None] = relationship()
+
+class LeadActivity(Base):
+    __tablename__ = 'lead_activities'
+    id: Mapped[int] = mapped_column(primary_key=True)
+    lead_id: Mapped[int] = mapped_column(ForeignKey('developer_leads.id', ondelete='CASCADE'), index=True)
+    actor_id: Mapped[int | None] = mapped_column(ForeignKey('users.id', ondelete='SET NULL'))
+    kind: Mapped[str] = mapped_column(String(40))
+    channel: Mapped[str] = mapped_column(String(20), default='internal')
+    outcome: Mapped[str] = mapped_column(String(30), default='recorded')
+    summary: Mapped[str] = mapped_column(Text)
+    details: Mapped[dict] = mapped_column(JSON, default=dict)
+    created_at: Mapped[datetime] = mapped_column(DateTime(timezone=True), default=utcnow)
+
+class LeadFollowUp(Base):
+    __tablename__ = 'lead_follow_ups'
+    id: Mapped[int] = mapped_column(primary_key=True)
+    lead_id: Mapped[int] = mapped_column(ForeignKey('developer_leads.id', ondelete='CASCADE'), index=True)
+    summary: Mapped[str] = mapped_column(String(500))
+    due_at: Mapped[datetime] = mapped_column(DateTime(timezone=True), index=True)
+    completed_at: Mapped[datetime | None] = mapped_column(DateTime(timezone=True))
+    created_at: Mapped[datetime] = mapped_column(DateTime(timezone=True), default=utcnow)
 
 class SaaSBuildPlan(Base):
     __tablename__ = 'saas_build_plans'

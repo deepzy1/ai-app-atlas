@@ -189,7 +189,7 @@ async function handleAction(button) {
   if(button.dataset.view){state.view=button.dataset.view;return render();}
   if(button.id==='load-more'){state.limit+=18;const y=scrollY;await render();scrollTo(0,y);}
   if(button.id==='clear-filters'){state.limit=18;go('/explore');}
-  if(button.id==='logout-button'){await api('/api/auth/logout',{method:'POST'});state.user=null;await refreshWorkspace();toast('You’re signed out. Keep exploring.');go('/');}
+  if(button.id==='logout-button'){await api('/api/auth/logout',{method:'POST'});state.user=null;clearEnquiryDrafts();await refreshWorkspace();toast('You’re signed out. Keep exploring.');go('/');}
 }
 document.addEventListener('click',event=>{
   const link=event.target.closest('a[data-nav]');
