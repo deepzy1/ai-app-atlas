@@ -9,6 +9,7 @@ from sqlalchemy.orm import Session
 
 from .database import ROOT, get_db
 from .models import User
+from . import settings  # Validate production settings before any secret fallback.
 
 passwords = PasswordHash.recommended()
 secret = os.getenv('JWT_SECRET')

@@ -1,4 +1,7 @@
 import json
+import logging
+import os
+import threading
 import time
 from collections import defaultdict, deque
 from contextlib import asynccontextmanager
@@ -6,6 +9,8 @@ from urllib.parse import urlsplit
 
 from fastapi import Depends, FastAPI, HTTPException, Query, Request, Response
 from fastapi.responses import FileResponse, JSONResponse
+from fastapi.exceptions import RequestValidationError
+from starlette.middleware.trustedhost import TrustedHostMiddleware
 from fastapi.staticfiles import StaticFiles
 from sqlalchemy import String, cast, func, or_, select
 from sqlalchemy.exc import IntegrityError
@@ -19,30 +24,69 @@ from .leads import router as leads_router, require_admin
 from .build_plans import router as build_plans_router
 from .migrations import upgrade
 from .schemas import Login, Preferences, Progress, Register
+from .settings import ALLOWED_HOSTS, PRODUCTION, PUBLIC_ORIGIN
+
+log = logging.getLogger('atlas')
+if PRODUCTION:
+    logging.basicConfig(level=logging.INFO, format='%(asctime)s %(levelname)s %(name)s %(message)s')
 
 @asynccontextmanager
 async def lifespan(_):
     Base.metadata.create_all(engine)
     upgrade(engine)
     seed_catalog()
+    log.info('Application initialized; SQLite schema and catalog ready')
     yield
 
-app = FastAPI(title='AI App Atlas', lifespan=lifespan)
+app = FastAPI(title='AI App Atlas', lifespan=lifespan,
+              docs_url=None if PRODUCTION else '/docs',
+              redoc_url=None if PRODUCTION else '/redoc',
+              openapi_url=None if PRODUCTION else '/openapi.json')
+if ALLOWED_HOSTS:
+    app.add_middleware(TrustedHostMiddleware, allowed_hosts=ALLOWED_HOSTS, www_redirect=False)
 app.include_router(leads_router)
 app.include_router(build_plans_router)
 app.mount('/static', StaticFiles(directory=ROOT / 'frontend/static'), name='static')
 attempts = defaultdict(deque)
+attempt_lock = threading.Lock()
+
+@app.exception_handler(RequestValidationError)
+async def invalid_request(request, exc):
+    # Validation errors must not echo passwords or customer input.
+    return JSONResponse({'detail': [{k: e[k] for k in ('type', 'loc', 'msg')} for e in exc.errors()]}, status_code=422)
 
 @app.middleware('http')
 async def response_headers(request: Request, call_next):
+    response = await guarded_request(request, call_next)
+    response.headers['X-Content-Type-Options'] = 'nosniff'
+    response.headers['Referrer-Policy'] = 'no-referrer'
+    response.headers['X-Frame-Options'] = 'DENY'
+    response.headers['Permissions-Policy'] = 'camera=(), microphone=(), geolocation=()'
+    response.headers['Content-Security-Policy'] = "default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; font-src 'self'; connect-src 'self'; frame-ancestors 'none'; base-uri 'self'; form-action 'self'"
+    if PRODUCTION:
+        response.headers['Strict-Transport-Security'] = 'max-age=31536000'
+        route = request.scope.get('route')
+        # Route templates omit bearer opportunity tokens, IDs and query strings.
+        log.info('request method=%s route=%s status=%s', request.method,
+                 getattr(route, 'path', 'unmatched'), response.status_code)
+    if request.url.path.startswith(('/api/', '/admin/')):
+        response.headers['Cache-Control'] = 'no-store'
+    return response
+
+async def guarded_request(request: Request, call_next):
     origin = request.headers.get('origin')
     if request.method in {'POST','DELETE','PUT','PATCH'} and request.headers.get('sec-fetch-site') == 'cross-site':
         return JSONResponse({'detail': 'Cross-site requests are not allowed'}, status_code=403)
     if request.method in {'POST','DELETE','PUT','PATCH'} and origin:
         # TLS terminates at a reverse proxy on hosts such as Render. Compare
         # public authorities rather than the internal HTTP scheme.
-        parsed = urlsplit(origin)
-        if parsed.scheme not in {'http', 'https'} or parsed.netloc != request.headers.get('host'):
+        try:
+            parsed = urlsplit(origin)
+        except ValueError:
+            return JSONResponse({'detail': 'Invalid Origin header'}, status_code=403)
+        if (parsed.scheme not in {'http', 'https'} or parsed.netloc != request.headers.get('host')
+                or parsed.path or parsed.query or parsed.fragment or parsed.username
+                or (PRODUCTION and origin != PUBLIC_ORIGIN)):
             return JSONResponse({'detail': 'Cross-origin requests are not allowed'}, status_code=403)
     if request.method in {'POST', 'PATCH', 'PUT'} and request.url.path.startswith('/api/'):
         body = bytearray()
@@ -51,26 +95,26 @@ async def response_headers(request: Request, call_next):
             if len(body) > 65536:
                 return JSONResponse({'detail': 'Request body is too large'}, status_code=413)
         request._body = bytes(body)
-    response = await call_next(request)
-    response.headers['X-Content-Type-Options'] = 'nosniff'
-    response.headers['Referrer-Policy'] = 'strict-origin-when-cross-origin'
-    response.headers['X-Frame-Options'] = 'DENY'
-    response.headers['Content-Security-Policy'] = "default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; font-src 'self'; connect-src 'self'; frame-ancestors 'none'; base-uri 'self'; form-action 'self'"
-    if request.url.path.startswith(('/api/', '/admin/')):
-        response.headers['Cache-Control'] = 'no-store'
-    return response
+    try:
+        return await call_next(request)
+    except Exception:
+        if not PRODUCTION:
+            raise
+        log.error('Unhandled request failure; customer input and SQL omitted')
+        return JSONResponse({'detail': 'Internal server error'}, status_code=500)
 
 def rate_limit(request):
     key = request.client.host if request.client else 'unknown'
     now = time.monotonic()
-    bucket = attempts[key]
-    while bucket and now - bucket[0] > 60: bucket.popleft()
-    if len(bucket) >= 20: raise HTTPException(429, 'Too many attempts. Please try again in a minute.')
-    bucket.append(now)
-    # Bound memory used by idle client addresses.
-    if len(attempts) > 10000:
-        for address in list(attempts):
-            if not attempts[address] or now - attempts[address][-1] > 60: del attempts[address]
+    with attempt_lock:
+        bucket = attempts[key]
+        while bucket and now - bucket[0] > 60: bucket.popleft()
+        if len(bucket) >= 20:
+            raise HTTPException(429, 'Too many attempts. Please try again in a minute.', headers={'Retry-After': '60'})
+        bucket.append(now)
+        if len(attempts) > 10000:
+            for address in list(attempts):
+                if not attempts[address] or now - attempts[address][-1] > 60: del attempts[address]
 
 def profile(user, db):
     pref = db.get(UserPreference, user.id)
@@ -142,7 +186,8 @@ def me(user: User = Depends(current_user), db: Session = Depends(get_db)):
 def logout(response: Response, user: User = Depends(current_user), db: Session = Depends(get_db)):
     user.token_version += 1
     db.add(user); db.commit()
-    response.delete_cookie('atlas_session', path='/')
+    response.delete_cookie('atlas_session', path='/', httponly=True, samesite='lax',
+                           secure=os.getenv('COOKIE_SECURE', 'false').lower() == 'true')
     return {'ok': True}
 
 @app.get('/api/saved')

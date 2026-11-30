@@ -24,6 +24,15 @@ def run_checks():
         page.goto(BASE+'/')
         expect(page.get_by_role('heading',name='Discover AI projects. Build your business idea.')).to_be_visible()
         expect(page.locator('.app-card')).to_have_count(6)
+        # Verify every curated learning-path guide resolves to a real catalog page.
+        page.goto(BASE+'/learning-paths')
+        expect(page.locator('.learning-card')).to_have_count(3)
+        expect(page.locator('.learning-step')).to_have_count(9)
+        learning_links=page.locator('.learning-step a').evaluate_all('(links)=>links.map(a=>a.getAttribute("href"))')
+        for href in learning_links:
+            page.goto(BASE+href)
+            expect(page.locator('#setup')).to_be_visible()
+        page.goto(BASE)
         page.locator('.topnav [data-route=saas-builder]').click()
         expect(page.get_by_role('heading',name='SaaS Opportunity Engine')).to_be_visible()
         page.screenshot(path=str(OUT/'builder-desktop.png'),full_page=True)
@@ -151,7 +160,7 @@ def run_checks():
         browser.close()
     assert not errors, errors
     return {'status':'passed','page_errors':errors,'widths':[1536,1024,768,390,320],
-        'checks':['discovery','catalog-grounded matching','reuse and gaps','build plan','roadmap download','guest enquiry','prefill','draft reopen','CLI admin grant','private dashboard','lead editing','qualification metrics','CSV export','WhatsApp link','saved apps','compare CTA','detail CTA','progress','12 themes','theme persistence','search','filters','list view','responsive layouts','privacy deletion','logout','unauthorized access']}
+        'checks':['discovery','three learning paths and nine working guide links','catalog-grounded matching','reuse and gaps','build plan','roadmap download','guest enquiry','prefill','draft reopen','CLI admin grant','private dashboard','lead editing','qualification metrics','CSV export','WhatsApp link','saved apps','compare CTA','detail CTA','progress','12 themes','theme persistence','search','filters','list view','responsive layouts','privacy deletion','logout','unauthorized access']}
 
 def main():
     with tempfile.TemporaryDirectory(prefix='atlas-browser-') as directory:

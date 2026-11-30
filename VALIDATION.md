@@ -45,3 +45,23 @@ All Phase 2.2 acceptance criteria pass. See `PHASE2_2.md` for endpoints, databas
 - Successful API/browser runs used approved execution outside the sandbox's TestClient restriction. Browser tools were unavailable in-session, so the established Playwright/Chromium scripts supplied browser QA. WhatsApp navigation was intercepted; no real customer messages were sent. Real SMTP delivery remains unverified, as does hosted deployment. The existing Starlette/httpx deprecation warning remains.
 
 All Phase 2.3 acceptance criteria pass. See `PHASE2_3.md` for the pre-implementation audit, complete file/schema/API inventory, analytics definitions and operational limits. Restart/rebuild the existing app to activate the code and startup migration.
+
+## Phase 2.4 — local production preparation (November 30, 2026)
+
+- Application regression suite: **87 passed**, including 11 production configuration,
+  private error/header, WAL backup and restoration cases. One existing Starlette/httpx
+  adapter deprecation warning remains.
+- All three existing Chromium suites pass across five viewport widths and 12 themes.
+  Phase 2.1 now also visits all nine guide links in the three learning paths.
+- Isolated production Docker test passes: 216 applications, non-root/read-only
+  execution, private port binding, HTTPS via a local test CA, HTTP redirection,
+  secure sessions, protected admin, enquiry deletion, rate limits, container
+  restart/recreation, full-row backup comparison and booting the restored application.
+- The snap Docker host rejects `no-new-privileges` before executing Python. The
+  isolated run uses explicit `--snap-compat` to omit only that option; production
+  retains it and needs verification on Oracle's official Docker installation.
+- Public Oracle deployment, actual ARM64 execution, Let's Encrypt renewal and VM
+  reboot are pending external access. No cloud resource was created or upgraded;
+  existing tenancy billing state is unknown. Current local app data remains untouched.
+- Full audit, precise commands, dependency evidence, file manifest and limitations
+  are in `PHASE2_4.md`; `PRODUCTION_CHECKLIST.md` keeps remote acceptance open.

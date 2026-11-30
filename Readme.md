@@ -91,6 +91,19 @@ Pages: `/`, `/explore`, `/apps/{slug}`, `/learning-paths`, `/compare`, `/saved`,
 
 API docs: `/docs`. Public endpoints: `/api/apps`, `/api/apps/{slug}`, `/api/categories`, `/api/search`. Account endpoints: `/api/auth/register`, `/api/auth/login`, `/api/auth/logout`, `/api/auth/me`, `/api/saved`, `/api/saved/{app_id}`, `/api/progress`, `/api/progress/{app_id}`, `/api/preferences`. Authentication uses an expiring JWT in an HttpOnly, SameSite cookie; passwords use Argon2. Logout revokes existing tokens by increasing the user's token version. Set `COOKIE_SECURE=true` behind production HTTPS.
 
+## Oracle production deployment — Phase 2.4
+
+Production setup is in [DEPLOYMENT.md](DEPLOYMENT.md), with account and cost checks
+in [ORACLE_CLOUD_SETUP.md](ORACLE_CLOUD_SETUP.md). Use the standalone production
+Compose file and `.env.production.example`; keep the existing SQLite volume and
+signing secret. Production disables `/docs`, `/redoc` and `/openapi.json`.
+
+See [PHASE2_4.md](PHASE2_4.md) for the audit, tests, fixes and remaining external
+steps; [PRODUCTION_CHECKLIST.md](PRODUCTION_CHECKLIST.md) for acceptance;
+[BACKUP_RESTORE.md](BACKUP_RESTORE.md) for recovery; and
+[ENVIRONMENT_VARIABLES.md](ENVIRONMENT_VARIABLES.md) for configuration.
+Oracle provisioning, public HTTPS and VM reboot acceptance remain pending.
+
 ## Render
 
 Create a Docker web service from this repository. Set `JWT_SECRET`, `COOKIE_SECURE=true`, and `DATABASE_URL=sqlite:////var/data/atlas.db`. Attach a persistent disk at `/var/data`; free ephemeral containers do not preserve SQLite. Render supplies `PORT`, which the Docker entrypoint respects (default 8000). The health endpoint is `/api/health`. Do not commit `.env` or the database.

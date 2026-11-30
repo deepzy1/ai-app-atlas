@@ -1,5 +1,11 @@
 .venv
 .env
+.env.*
+backups
+deploy/generated
+data/.jwt_secret
+*.pem
+*.key
 .git
 .agents
 .codex

@@ -1,0 +1,10 @@
+[Unit]
+Description=Verified AI App Atlas SQLite backup
+Requires=docker.service
+After=docker.service
+
+[Service]
+Type=oneshot
+WorkingDirectory=/opt/ai-app-atlas
+ExecStart=/bin/bash /opt/ai-app-atlas/scripts/backup-production.sh
+UMask=0077
